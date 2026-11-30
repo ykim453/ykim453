@@ -1,20 +1,35 @@
-<h1 align="center">안녕하세요, ykim453입니다 👋</h1>
-<p align="center">캠퍼스와 동네에서 마주치는 일상의 문제를 웹 서비스로 풀어봅니다.</p>
+<h1 align="center">ykim453 · 웹 개발자</h1>
+<p align="center">사용자 화면에서 API와 데이터베이스, 배포까지 연결해 웹 서비스를 개발합니다.</p>
 
-## 🛠️ 만든 프로젝트
+## 🧰 기술 스택
 
-### 🎓 캠퍼스 리마켓
+- **백엔드** · Java, Spring Boot, C#, ASP.NET Core, Node.js, Cloudflare Workers
+- **프런트엔드** · JavaScript, React, HTML/CSS, 반응형 UI
+- **데이터베이스·배포** · MySQL, SQLite, Cloudflare D1, Docker Compose
 
-학생 중고거래와 학교생활 정보를 한곳에 모은 웹 서비스입니다. 학생용 마켓과 학교 달력, 사장·매니저 센터, 관리자 화면을 제공합니다.
+## 🚀 대표 프로젝트
 
-`Java` · `Spring Boot` · `MySQL` · `Docker Compose`
+### K-링고 (K-Lingo) · 한국어 학습 웹앱
 
-[캠퍼스 리마켓 코드 및 실행 안내 →](https://github.com/ykim453/campus-remarket)
+- 영상과 자막을 연결해 원하는 구간을 반복 재생하고, 받아쓰기 답안을 자동으로 채점합니다.
+- 비회원 학습 기록은 브라우저에, 회원 학습 기록은 인증된 계정별로 MySQL에 저장합니다.
 
-### 💎 숨은 보석
+`C#` · `ASP.NET Core` · `MySQL` · `JavaScript`
 
-주민이 추천한 동네 가게를 발견하는 모바일 웹입니다. 가게별 휠체어 진입 등 접근성 제보와 이웃 가게 제휴 혜택을 한곳에서 볼 수 있습니다.
+### 🎓 캠퍼스 리마켓 · 캠퍼스 중고거래·학교생활 플랫폼
 
-`React` · `Node.js` · `SQLite` · `Cloudflare Workers & D1`
+- 학생, 사장·매니저, 관리자 역할별 화면과 학교 이메일 인증을 적용했습니다.
+- Spring Boot와 MySQL로 거래·회원·학교생활 데이터를 처리하고, Docker Compose로 앱과 DB를 함께 실행할 수 있게 구성했습니다.
 
-[숨은 보석 코드 및 시연 안내 →](https://github.com/ykim453/hidden-gem)
+`Java` · `Spring Boot` · `MyBatis` · `MySQL` · `Docker Compose`
+
+[캠퍼스 리마켓 저장소 →](https://github.com/ykim453/campus-remarket)
+
+### 💎 숨은 보석 · 동네 가게 발견 모바일 웹
+
+- React로 가게 발견 피드, 지도·상세 화면, 쿠폰과 저장한 가게를 모아 보는 내 활동 화면을 구성했습니다.
+- 추천·접근성 제보·점주 승인·제휴 쿠폰을 API로 연결했습니다. 로컬에서는 SQLite, 배포 환경에서는 Cloudflare D1에 데이터를 저장합니다.
+
+`JavaScript` · `React` · `Node.js` · `SQLite` · `Cloudflare Workers & D1`
+
+[숨은 보석 저장소 →](https://github.com/ykim453/hidden-gem)
