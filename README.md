@@ -16,7 +16,7 @@
 
 `Java` · `Spring Boot` · `MyBatis` · `MySQL` · `Docker Compose`
 
-[캠퍼스 리마켓 저장소 →](https://github.com/ykim453/campus-remarket) · [캠퍼스 리마켓 프로젝트 소개 보기 · Notion →](https://fossil-whistle-9d8.notion.site/42afde520e7f8010ab64e18fd73ff2e7?pvs=25)
+[캠퍼스 리마켓 저장소 →](https://github.com/eorha456-bot/Campus-Remarket) · [캠퍼스 리마켓 프로젝트 소개 보기 · Notion →](https://fossil-whistle-9d8.notion.site/42afde520e7f8010ab64e18fd73ff2e7?pvs=25)
 
 ### 📝 정보처리기사 오답노트 · 필기 기출 복습 웹앱
 
