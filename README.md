@@ -1,5 +1,6 @@
 <h1 align="center">ykim453 · 웹 개발자</h1>
 <p align="center">사용자 화면에서 API와 데이터베이스, 배포까지 연결해 웹 서비스를 개발합니다.</p>
+<p align="center"><a href="https://fossil-whistle-9d8.notion.site/42afde520e7f8078b11df190cc034d98">노션 포트폴리오 ↗</a></p>
 
 ## 🧰 기술 스택
 
