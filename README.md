@@ -16,7 +16,7 @@
 
 `Java` · `Spring Boot` · `MyBatis` · `MySQL` · `Docker Compose`
 
-[캠퍼스 리마켓 저장소 →](https://github.com/ykim453/campus-remarket)
+[캠퍼스 리마켓 저장소 →](https://github.com/ykim453/campus-remarket) · [캠퍼스 리마켓 프로젝트 소개 보기 · Notion →](https://fossil-whistle-9d8.notion.site/42afde520e7f8010ab64e18fd73ff2e7?pvs=25)
 
 ### 📝 정보처리기사 오답노트 · 필기 기출 복습 웹앱
 
@@ -25,7 +25,7 @@
 
 `C#` · `ASP.NET Core` · `SQLite` · `Docker` · `Render`
 
-[정보처리기사 오답노트 직접 실행 →](https://jeongcheogi-note-mysql.onrender.com/#library)
+[정보처리기사 오답노트 직접 실행 →](https://jeongcheogi-note-mysql.onrender.com/#library) · [정보처리기사 오답노트 프로젝트 소개 보기 · Notion →](https://fossil-whistle-9d8.notion.site/42afde520e7f8078b11df190cc034d98#42afde520e7f80c4be81fbdad9b2420d)
 
 ### 💎 숨은 보석 · 동네 가게 발견 모바일 웹
 
@@ -34,7 +34,7 @@
 
 `JavaScript` · `React` · `Node.js` · `SQLite` · `Cloudflare Workers & D1`
 
-[숨은 보석 저장소 →](https://github.com/ykim453/hidden-gem)
+[숨은 보석 저장소 →](https://github.com/ykim453/hidden-gem) · [숨은 보석 프로젝트 소개 보기 · Notion →](https://fossil-whistle-9d8.notion.site/42afde520e7f80d2af02c67d6554eed0?pvs=25)
 
 ### 🌐 K-링고 (K-Lingo) · 한국어 학습 웹앱
 
