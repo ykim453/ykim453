@@ -43,4 +43,4 @@
 
 `C#` · `ASP.NET Core` · `MySQL` · `JavaScript`
 
-[K-링고 프로젝트 소개 보기 · Notion →](https://fossil-whistle-9d8.notion.site/K-42afde520e7f80798a98c94d0c8b93f5?pvs=25)
+[K-링고 소스 코드 · GitHub →](https://github.com/ykim453/k-lingo) · [K-링고 프로젝트 소개 보기 · Notion →](https://fossil-whistle-9d8.notion.site/K-42afde520e7f80798a98c94d0c8b93f5?pvs=25)
