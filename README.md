@@ -33,3 +33,12 @@
 `JavaScript` · `React` · `Node.js` · `SQLite` · `Cloudflare Workers & D1`
 
 [숨은 보석 저장소 →](https://github.com/ykim453/hidden-gem)
+
+### 📝 정보처리기사 오답노트 · 필기 기출 복습 웹앱
+
+- 회차별로 기출 문제를 찾아보고, 틀린 문제에 메모를 남겨 과목별로 다시 풀 수 있습니다.
+- 기출 회차 목록은 SQLite에서 읽고, 개인 메모와 날짜별 복습 기록은 사용 중인 브라우저에 저장합니다.
+
+`C#` · `ASP.NET Core` · `SQLite` · `Docker` · `Render`
+
+[정보처리기사 오답노트 직접 실행 →](https://jeongcheogi-note-mysql.onrender.com/#library)
