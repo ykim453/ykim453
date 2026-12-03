@@ -26,7 +26,7 @@
 
 `C#` · `ASP.NET Core` · `SQLite` · `Docker` · `Render`
 
-[정보처리기사 오답노트 직접 실행 →](https://jeongcheogi-note-mysql.onrender.com/#library)
+[정보처리기사 오답노트 저장소 →](https://github.com/ykim453/jeongcheogi-note-mysql)
 
 ### 💎 숨은 보석 · 동네 가게 발견 모바일 웹
 
