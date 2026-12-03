@@ -9,13 +9,6 @@
 
 ## 🚀 대표 프로젝트
 
-### K-링고 (K-Lingo) · 한국어 학습 웹앱
-
-- 영상과 자막을 연결해 원하는 구간을 반복 재생하고, 받아쓰기 답안을 자동으로 채점합니다.
-- 비회원 학습 기록은 브라우저에, 회원 학습 기록은 인증된 계정별로 MySQL에 저장합니다.
-
-`C#` · `ASP.NET Core` · `MySQL` · `JavaScript`
-
 ### 🎓 캠퍼스 리마켓 · 캠퍼스 중고거래·학교생활 플랫폼
 
 - 학생, 사장·매니저, 관리자 역할별 화면과 학교 이메일 인증을 적용했습니다.
@@ -24,6 +17,15 @@
 `Java` · `Spring Boot` · `MyBatis` · `MySQL` · `Docker Compose`
 
 [캠퍼스 리마켓 저장소 →](https://github.com/ykim453/campus-remarket)
+
+### 📝 정보처리기사 오답노트 · 필기 기출 복습 웹앱
+
+- 회차별로 기출 문제를 찾아보고, 틀린 문제에 메모를 남겨 과목별로 다시 풀 수 있습니다.
+- 기출 회차 목록은 SQLite에서 읽고, 개인 메모와 날짜별 복습 기록은 사용 중인 브라우저에 저장합니다.
+
+`C#` · `ASP.NET Core` · `SQLite` · `Docker` · `Render`
+
+[정보처리기사 오답노트 직접 실행 →](https://jeongcheogi-note-mysql.onrender.com/#library)
 
 ### 💎 숨은 보석 · 동네 가게 발견 모바일 웹
 
@@ -34,11 +36,9 @@
 
 [숨은 보석 저장소 →](https://github.com/ykim453/hidden-gem)
 
-### 📝 정보처리기사 오답노트 · 필기 기출 복습 웹앱
+### K-링고 (K-Lingo) · 한국어 학습 웹앱
 
-- 회차별로 기출 문제를 찾아보고, 틀린 문제에 메모를 남겨 과목별로 다시 풀 수 있습니다.
-- 기출 회차 목록은 SQLite에서 읽고, 개인 메모와 날짜별 복습 기록은 사용 중인 브라우저에 저장합니다.
+- 영상과 자막을 연결해 원하는 구간을 반복 재생하고, 받아쓰기 답안을 자동으로 채점합니다.
+- 비회원 학습 기록은 브라우저에, 회원 학습 기록은 인증된 계정별로 MySQL에 저장합니다.
 
-`C#` · `ASP.NET Core` · `SQLite` · `Docker` · `Render`
-
-[정보처리기사 오답노트 직접 실행 →](https://jeongcheogi-note-mysql.onrender.com/#library)
+`C#` · `ASP.NET Core` · `MySQL` · `JavaScript`
