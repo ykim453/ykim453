@@ -42,3 +42,5 @@
 - 비회원 학습 기록은 브라우저에, 회원 학습 기록은 인증된 계정별로 MySQL에 저장합니다.
 
 `C#` · `ASP.NET Core` · `MySQL` · `JavaScript`
+
+[K-링고 프로젝트 소개 보기 · Notion →](https://fossil-whistle-9d8.notion.site/K-42afde520e7f80798a98c94d0c8b93f5?pvs=25)
