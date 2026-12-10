@@ -17,7 +17,7 @@
 
 `Java` · `Spring Boot` · `MyBatis` · `MySQL` · `Docker Compose`
 
-[캠퍼스 리마켓 저장소 →](https://github.com/eorha456-bot/Campus-Remarket)
+[캠퍼스 리마켓 이용하기 ↗](https://cammarket.up.railway.app/) · [캠퍼스 리마켓 저장소 →](https://github.com/eorha456-bot/Campus-Remarket)
 
 ### 📝 정보처리기사 오답노트 · 필기 기출 복습 웹앱
 
@@ -26,7 +26,7 @@
 
 `C#` · `ASP.NET Core` · `SQLite` · `Docker` · `Render`
 
-[정보처리기사 오답노트 저장소 →](https://github.com/ykim453/jeongcheogi-note-mysql)
+[기출문제 풀어보기 ↗](https://jeongcheogi-note-mysql.onrender.com/#library) · [정보처리기사 오답노트 저장소 →](https://github.com/ykim453/jeongcheogi-note-mysql)
 
 ### 💎 숨은 보석 · 동네 가게 발견 모바일 웹
 
@@ -35,7 +35,7 @@
 
 `JavaScript` · `React` · `Node.js` · `SQLite` · `Cloudflare Workers & D1`
 
-[숨은 보석 저장소 →](https://github.com/ykim453/hidden-gem)
+[숨은 보석 체험하기 ↗](https://yeopgage-swap-demo.buzzytune8193.chatgpt.site/) · [숨은 보석 저장소 →](https://github.com/ykim453/hidden-gem)
 
 ### 🌐 K-링고 (K-Lingo) · 한국어 학습 웹앱
 
@@ -44,4 +44,15 @@
 
 `C#` · `ASP.NET Core` · `MySQL` · `JavaScript`
 
-[K-링고 소스 코드 · GitHub →](https://github.com/ykim453/k-lingo)
+[K-링고 학습 체험하기 ↗](https://k-lingo-korean-house.buzzytune8193.chatgpt.site/) · [K-링고 소스 코드 · GitHub →](https://github.com/ykim453/k-lingo)
+
+## 🗂️ 학습 저장소
+
+수업과 스터디에서 배운 내용을 프로젝트에 적용했습니다. 저장소 링크를 누르면 관련 코드를 볼 수 있습니다.
+
+| 학습 기간 | 학습 내용 | 저장소 |
+| --- | --- | --- |
+| 2026.07–09 | Java 프로그래밍과 HTML·CSS·JavaScript, MySQL 기초를 익혔습니다. | 캠퍼스 리마켓 [Java 코드](https://github.com/eorha456-bot/Campus-Remarket/tree/main/src/main/java) |
+| 2026.10–11 | Spring Boot와 MyBatis로 웹 요청을 처리하고, 거래·학교생활 데이터를 MySQL에서 조회하는 흐름을 익혔습니다. | 캠퍼스 리마켓 [SQL 매퍼](https://github.com/eorha456-bot/Campus-Remarket/tree/main/src/main/resources/mappers) |
+| 2026.11–12 | Node.js와 React를 공부하며 가게 목록·지도·상세 화면을 API에 연결했습니다. | 숨은 보석 [화면 코드](https://github.com/ykim453/hidden-gem/tree/main/public/features) · [서버 코드](https://github.com/ykim453/hidden-gem/blob/main/server.mjs) |
+| 2026.11–12 | 정보처리기사 스터디에서 기출문제를 함께 풀고 답을 고른 이유를 설명했습니다. 다시 볼 문제와 메모를 모으는 복습 앱을 만들었습니다. | [정보처리기사 오답노트](https://github.com/ykim453/jeongcheogi-note-mysql) |
