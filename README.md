@@ -17,7 +17,7 @@
 
 `Java` · `Spring Boot` · `MyBatis` · `MySQL` · `Docker Compose`
 
-[캠퍼스 리마켓 이용하기 ↗](https://cammarket.up.railway.app/) · [캠퍼스 리마켓 저장소 →](https://github.com/eorha456-bot/Campus-Remarket)
+[캠퍼스 리마켓 저장소 →](https://github.com/eorha456-bot/Campus-Remarket) · [캠퍼스 리마켓 이용하기 ↗](https://cammarket.up.railway.app/)
 
 ### 📝 정보처리기사 오답노트 · 필기 기출 복습 웹앱
 
