@@ -17,7 +17,7 @@
 
 `Java` · `Spring Boot` · `MyBatis` · `MySQL` · `Docker Compose`
 
-[캠퍼스 리마켓 저장소 →](https://github.com/eorha456-bot/Campus-Remarket) · [캠퍼스 리마켓 이용하기 ↗](https://cammarket.up.railway.app/)
+[캠퍼스 리마켓 이용하기 ↗](https://cammarket.up.railway.app/) · [캠퍼스 리마켓 저장소 →](https://github.com/eorha456-bot/Campus-Remarket)
 
 ### 📝 정보처리기사 오답노트 · 필기 기출 복습 웹앱
 
@@ -26,7 +26,7 @@
 
 `C#` · `ASP.NET Core` · `SQLite` · `Docker` · `Render`
 
-[기출문제 풀어보기 ↗](https://jeongcheogi-note-mysql.onrender.com/#library) · [정보처리기사 오답노트 저장소 →](https://github.com/ykim453/jeongcheogi-note-mysql)
+[정보처리기사 오답노트 이용하기 ↗](https://jeongcheogi-study.onrender.com/#library) · [정보처리기사 오답노트 저장소 →](https://github.com/ykim453/jeongcheogi-note-mysql)
 
 ### 💎 숨은 보석 · 동네 가게 발견 모바일 웹
 
@@ -35,7 +35,7 @@
 
 `JavaScript` · `React` · `Node.js` · `SQLite` · `Cloudflare Workers & D1`
 
-[숨은 보석 체험하기 ↗](https://yeopgage-swap-demo.buzzytune8193.chatgpt.site/) · [숨은 보석 저장소 →](https://github.com/ykim453/hidden-gem)
+[숨은 보석 이용하기 ↗](https://yeopgage-swap-demo.buzzytune8193.chatgpt.site/) · [숨은 보석 저장소 →](https://github.com/ykim453/hidden-gem)
 
 ### 🌐 K-링고 (K-Lingo) · 한국어 학습 웹앱
 
@@ -44,7 +44,7 @@
 
 `C#` · `ASP.NET Core` · `MySQL` · `JavaScript`
 
-[K-링고 학습 체험하기 ↗](https://k-lingo-korean-house.buzzytune8193.chatgpt.site/) · [K-링고 소스 코드 · GitHub →](https://github.com/ykim453/k-lingo)
+[K-링고 이용하기 ↗](https://k-lingo-korean-house.buzzytune8193.chatgpt.site/) · [K-링고 저장소 →](https://github.com/ykim453/k-lingo)
 
 ### 🧪 실습실 재료찾기 · 3D 실습 재고 지도
 
@@ -53,7 +53,7 @@
 
 `JavaScript` · `HTML Canvas` · `Cloudflare Workers & D1`
 
-[실습실 재료찾기 체험하기 ↗](https://lab-material-locator.buzzytune8193.chatgpt.site/) · [실습실 재료찾기 저장소 →](https://github.com/ykim453/lab-material-locator)
+[실습실 재료찾기 이용하기 ↗](https://lab-material-locator.buzzytune8193.chatgpt.site/) · [실습실 재료찾기 저장소 →](https://github.com/ykim453/lab-material-locator)
 
 ## 🗂️ 개발 실습
 
