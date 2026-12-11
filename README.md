@@ -53,7 +53,7 @@
 
 `JavaScript` · `HTML Canvas` · `Cloudflare Workers & D1`
 
-[실습실 재료찾기 저장소 →](https://github.com/ykim453/lab-material-locator)
+[실습실 재료찾기 체험하기 ↗](https://lab-material-locator.buzzytune8193.chatgpt.site/) · [실습실 재료찾기 저장소 →](https://github.com/ykim453/lab-material-locator)
 
 ## 🗂️ 개발 실습
 
