@@ -46,13 +46,23 @@
 
 [K-링고 학습 체험하기 ↗](https://k-lingo-korean-house.buzzytune8193.chatgpt.site/) · [K-링고 소스 코드 · GitHub →](https://github.com/ykim453/k-lingo)
 
-## 🗂️ 학습 저장소
+### 🧪 실습실 재료찾기 · 3D 실습 재고 지도
 
-수업과 스터디에서 배운 내용을 프로젝트에 적용했습니다. 저장소 링크를 누르면 관련 코드를 볼 수 있습니다.
+- 재료를 검색하면 3D 보관 지도에서 해당 서랍이 강조되고, 규격과 재고 수량을 확인할 수 있습니다.
+- 재료 등록·이동 이력을 남기고, 엑셀·CSV를 가져오기 전에 중복과 수량 오류를 표시합니다.
 
-| 학습 기간 | 학습 내용 | 저장소 |
-| --- | --- | --- |
-| 2026.07–09 | Java 프로그래밍과 HTML·CSS·JavaScript, MySQL 기초를 익혔습니다. | 캠퍼스 리마켓 [Java 코드](https://github.com/eorha456-bot/Campus-Remarket/tree/main/src/main/java) |
-| 2026.10–11 | Spring Boot와 MyBatis로 웹 요청을 처리하고, 거래·학교생활 데이터를 MySQL에서 조회하는 흐름을 익혔습니다. | 캠퍼스 리마켓 [SQL 매퍼](https://github.com/eorha456-bot/Campus-Remarket/tree/main/src/main/resources/mappers) |
-| 2026.11–12 | Node.js와 React를 공부하며 가게 목록·지도·상세 화면을 API에 연결했습니다. | 숨은 보석 [화면 코드](https://github.com/ykim453/hidden-gem/tree/main/public/features) · [서버 코드](https://github.com/ykim453/hidden-gem/blob/main/server.mjs) |
-| 2026.11–12 | 정보처리기사 스터디에서 기출문제를 함께 풀고 답을 고른 이유를 설명했습니다. 다시 볼 문제와 메모를 모으는 복습 앱을 만들었습니다. | [정보처리기사 오답노트](https://github.com/ykim453/jeongcheogi-note-mysql) |
+`JavaScript` · `HTML Canvas` · `Cloudflare Workers & D1`
+
+[실습실 재료찾기 저장소 →](https://github.com/ykim453/lab-material-locator)
+
+## 🗂️ 개발 실습
+
+| 분야 | 실습 내용 |
+| --- | --- |
+| [Java · Spring Boot](https://github.com/eorha456-bot/Campus-Remarket/tree/main/src/main/java) | 회원·거래·학교생활 API와 사용자 역할별 기능 구성 |
+| [MyBatis · MySQL](https://github.com/eorha456-bot/Campus-Remarket/tree/main/src/main/resources/mappers) | SQL 매퍼로 회원·상품·거래 데이터 조회와 변경 |
+| [C# · ASP.NET Core](https://github.com/ykim453/k-lingo/blob/main/CoursePractice.cs) | 받아쓰기 채점 API와 회원 학습 기록 저장 |
+| [React](https://github.com/ykim453/hidden-gem/tree/main/public/features) | 가게 목록과 지도 연결, 지역·업종 필터, 상세 화면 전환 |
+| [Node.js · SQLite](https://github.com/ykim453/hidden-gem/blob/main/server.mjs) | 로컬 HTTP 서버에서 API 실행, SQLite 연결과 마이그레이션 적용 |
+| [JavaScript · Canvas](https://github.com/ykim453/lab-material-locator/blob/main/dist/scene.js) | 3D 보관 지도 그리기, 서랍 선택과 검색 결과 강조 |
+| [Cloudflare Workers · D1](https://github.com/ykim453/lab-material-locator/blob/main/worker.mjs) | 재고 저장 API와 버전 비교를 통한 동시 저장 충돌 처리 |
