@@ -57,12 +57,12 @@
 
 ## 🗂️ 개발 실습
 
-| 분야 | 실습 내용 |
+| 실습 내용 | 분야 |
 | --- | --- |
-| [Java · Spring Boot](https://github.com/eorha456-bot/Campus-Remarket/tree/main/src/main/java) | 회원·거래·학교생활 API와 사용자 역할별 기능 구성 |
-| [MyBatis · MySQL](https://github.com/eorha456-bot/Campus-Remarket/tree/main/src/main/resources/mappers) | SQL 매퍼로 회원·상품·거래 데이터 조회와 변경 |
-| [C# · ASP.NET Core](https://github.com/ykim453/k-lingo/blob/main/CoursePractice.cs) | 받아쓰기 채점 API와 회원 학습 기록 저장 |
-| [React](https://github.com/ykim453/hidden-gem/tree/main/public/features) | 가게 목록과 지도 연결, 지역·업종 필터, 상세 화면 전환 |
-| [Node.js · SQLite](https://github.com/ykim453/hidden-gem/blob/main/server.mjs) | 로컬 HTTP 서버에서 API 실행, SQLite 연결과 마이그레이션 적용 |
-| [JavaScript · Canvas](https://github.com/ykim453/lab-material-locator/blob/main/dist/scene.js) | 3D 보관 지도 그리기, 서랍 선택과 검색 결과 강조 |
-| [Cloudflare Workers · D1](https://github.com/ykim453/lab-material-locator/blob/main/worker.mjs) | 재고 저장 API와 버전 비교를 통한 동시 저장 충돌 처리 |
+| 회원·거래·학교생활 API와 사용자 역할별 기능 구성 | [Java · Spring Boot](https://github.com/eorha456-bot/Campus-Remarket/tree/main/src/main/java) |
+| SQL 매퍼로 회원·상품·거래 데이터 조회와 변경 | [MyBatis · MySQL](https://github.com/eorha456-bot/Campus-Remarket/tree/main/src/main/resources/mappers) |
+| 받아쓰기 채점 API와 회원 학습 기록 저장 | [C# · ASP.NET Core](https://github.com/ykim453/k-lingo/blob/main/CoursePractice.cs) |
+| 가게 목록과 지도 연결, 지역·업종 필터, 상세 화면 전환 | [React](https://github.com/ykim453/hidden-gem/tree/main/public/features) |
+| 로컬 HTTP 서버에서 API 실행, SQLite 연결과 마이그레이션 적용 | [Node.js · SQLite](https://github.com/ykim453/hidden-gem/blob/main/server.mjs) |
+| 3D 보관 지도 그리기, 서랍 선택과 검색 결과 강조 | [JavaScript · Canvas](https://github.com/ykim453/lab-material-locator/blob/main/dist/scene.js) |
+| 재고 저장 API와 버전 비교를 통한 동시 저장 충돌 처리 | [Cloudflare Workers · D1](https://github.com/ykim453/lab-material-locator/blob/main/worker.mjs) |
