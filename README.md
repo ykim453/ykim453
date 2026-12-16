@@ -1,11 +1,12 @@
 <h1 align="center">ykim453 · 웹 개발자</h1>
-<p align="center">사용자 화면에서 API와 데이터베이스, 배포까지 연결해 웹 서비스를 개발합니다.</p>
+<p align="center">대표 프로젝트 <a href="https://github.com/eorha456-bot/Campus-Remarket">캠퍼스 리마켓</a>에서 구매자 화면을 설계하고, React에서 Spring Boot와 MyBatis까지 상품 가격이 표시되는 과정을 검증했습니다.</p>
 <p align="center"><a href="https://fossil-whistle-9d8.notion.site/42afde520e7f8078b11df190cc034d98">노션 포트폴리오 ↗</a></p>
 
 ## 🧰 기술 스택
 
 - **백엔드** · Java, Spring Boot, C#, ASP.NET Core, Node.js, Cloudflare Workers
 - **프런트엔드** · JavaScript, React, HTML/CSS, 반응형 UI
+- **모바일** · Flutter, Dart, Kotlin, Android
 - **데이터베이스·배포** · MySQL, SQLite, Cloudflare D1, Docker Compose
 
 ## 🚀 대표 프로젝트
@@ -18,7 +19,7 @@
 
 `Java` · `Spring Boot` · `MyBatis` · `MySQL` · `Docker Compose`
 
-[캠퍼스 리마켓 이용하기 ↗](https://cammarket.up.railway.app/) · [캠퍼스 리마켓 저장소 →](https://github.com/eorha456-bot/Campus-Remarket)
+[캠퍼스 리마켓 저장소 →](https://github.com/eorha456-bot/Campus-Remarket) · [캠퍼스 리마켓 이용하기 ↗](https://cammarket.up.railway.app/)
 
 ### 📝 정보처리기사 오답노트 · 필기 기출 복습 웹앱
 
@@ -56,6 +57,15 @@
 `JavaScript` · `HTML Canvas` · `Cloudflare Workers & D1`
 
 [실습실 재료찾기 이용하기 ↗](https://lab-material-locator.buzzytune8193.chatgpt.site/) · [실습실 재료찾기 저장소 →](https://github.com/ykim453/lab-material-locator)
+
+### 🌙 WakeSafe(아침까지) · 배터리 잔량을 예측하는 Android 알람 앱
+
+- 기상 시각과 영상 재생 시간을 입력하면 예상 배터리 잔량과 방전 시각, 아침에 10%를 남길 수 있는 최대 시청 시간을 계산합니다.
+- Flutter 화면과 Kotlin의 AlarmManager를 연결했습니다. 앱을 다시 열 때 저장된 알람을 확인해 예약 시각이 10분 넘게 지난 알람은 취소합니다.
+
+`Flutter` · `Dart` · `Kotlin` · `Android`
+
+[WakeSafe 저장소 →](https://github.com/ykim453/until-morning) · [Android 설치 파일과 사용 안내 ↗](https://github.com/ykim453/until-morning/releases/tag/v1.0.0)
 
 ## 🗂️ 개발 실습
 
