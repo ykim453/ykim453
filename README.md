@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile-terminal.svg" alt="김예솔 · 웹 개발자. 구매자 화면, 가게 지도, 3D 재고 지도를 API와 데이터베이스에 연결한 프로젝트를 소개합니다." width="100%" />
+  <img src="./assets/profile-project-banner.svg" alt="김예솔 · 웹 개발자. 대표 프로젝트는 캠퍼스 리마켓, 정보처리기사 오답노트, 숨은 보석입니다. 오른쪽 그래프는 화면과 API, 데이터베이스의 연결을 보여줍니다." width="100%" />
 </p>
 <p align="center"><strong>사용자가 필요한 정보를 쉽게 찾고 다음 행동으로 이어갈 수 있도록 웹 서비스를 만드는 풀스택 개발자 김예솔입니다.</strong></p>
 <p align="center">프로젝트의 상세 내용은 <a href="https://fossil-whistle-9d8.notion.site/42afde520e7f8078b11df190cc034d98">노션 포트폴리오 ↗</a>에서 확인하실 수 있습니다.</p>
