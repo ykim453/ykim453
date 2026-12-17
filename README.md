@@ -2,7 +2,6 @@
   <img src="./assets/profile-terminal.svg" alt="김예솔 · 웹 개발자. 구매자 화면, 가게 지도, 3D 재고 지도를 API와 데이터베이스에 연결한 프로젝트를 소개합니다." width="100%" />
 </p>
 <p align="center"><strong>화면 설계부터 API·DB 연동까지 구현하는 풀스택 개발자 김예솔입니다.</strong></p>
-<p align="center"><a href="https://github.com/eorha456-bot/Campus-Remarket">캠퍼스 리마켓</a>에서 구매자 화면을 설계하고, <a href="https://github.com/ykim453/hidden-gem">숨은 보석</a>에서 지도 탐색과 주소 검색을 구현했습니다.</p>
 <p align="center"><a href="https://fossil-whistle-9d8.notion.site/42afde520e7f8078b11df190cc034d98">노션 포트폴리오 ↗</a></p>
 
 ## 🧰 기술 스택
