@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile-banner.png" alt="김예솔 · 웹 개발자. 캠퍼스 리마켓에서 MySQL과 Spring Boot를 거쳐 React 화면에 상품 가격을 표시하는 흐름." width="100%" />
+  <img src="./assets/profile-banner.svg" alt="김예솔 · 웹 개발자. 구매자 화면, 가게 지도, 3D 재고 지도를 API와 데이터베이스에 연결한 프로젝트를 소개합니다." width="100%" />
 </p>
 <p align="center">검색과 지도처럼 사용자가 정보를 찾는 화면을 만들고, 화면에 필요한 데이터를 API로 연결하는 웹 개발자입니다.</p>
 <p align="center"><a href="https://github.com/eorha456-bot/Campus-Remarket">캠퍼스 리마켓</a>에서는 구매자 화면을 설계하고, Spring Boot와 MyBatis에서 조회한 상품 가격이 React 화면에 올바르게 표시되는지 검증했습니다. <a href="https://github.com/ykim453/hidden-gem">숨은 보석</a>에서는 가게 탐색 지도와 추천 폼의 주소 검색을 구현했습니다.</p>
