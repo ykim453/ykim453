@@ -1,9 +1,9 @@
 <p align="center">
   <img src="./assets/profile-terminal.svg" alt="김예솔 · 웹 개발자. 구매자 화면, 가게 지도, 3D 재고 지도를 API와 데이터베이스에 연결한 프로젝트를 소개합니다." width="100%" />
 </p>
-<p align="center"><strong>사용자가 필요한 정보를 쉽게 찾고 다음 행동으로 이어갈 수 있도록 웹 서비스를 만드는 풀스택 개발자 김예솔입니다.</strong> 화면의 사용 흐름을 설계하고, 필요한 데이터를 API와 데이터베이스에 연결합니다.</p>
-<p align="center">팀 프로젝트 <a href="https://github.com/eorha456-bot/Campus-Remarket">캠퍼스 리마켓</a>에서는 구매자 화면을 설계하고, 상품 가격이 조회부터 React 화면 표시까지 정확하게 이어지는지 검증했습니다. <a href="https://github.com/ykim453/hidden-gem">숨은 보석</a>에서는 휴대폰 화면에 맞춘 가게 탐색 지도와 추천 폼의 카카오 주소 검색을 구현했습니다.</p>
-<p align="center">프로젝트별 담당 기능과 구현 과정은 <a href="https://fossil-whistle-9d8.notion.site/42afde520e7f8078b11df190cc034d98">노션 포트폴리오 ↗</a>에서 보실 수 있습니다.</p>
+<p align="center"><strong>화면 설계부터 API·DB 연동까지 구현하는 풀스택 개발자 김예솔입니다.</strong></p>
+<p align="center"><a href="https://github.com/eorha456-bot/Campus-Remarket">캠퍼스 리마켓</a>에서 구매자 화면을 설계하고, <a href="https://github.com/ykim453/hidden-gem">숨은 보석</a>에서 지도 탐색과 주소 검색을 구현했습니다.</p>
+<p align="center"><a href="https://fossil-whistle-9d8.notion.site/42afde520e7f8078b11df190cc034d98">노션 포트폴리오 ↗</a></p>
 
 ## 🧰 기술 스택
 
