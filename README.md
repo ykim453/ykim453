@@ -33,7 +33,7 @@
 
 [정보처리기사 오답노트 이용하기 ↗](https://jeongcheogi-study.onrender.com/#library) · [정보처리기사 오답노트 저장소 →](https://github.com/ykim453/jeongcheogi-note-mysql)
 
-### 💎 숨은 보석 · 동네 가게 발견 모바일 웹
+### 💎 숨은 보석 · 동네 가게 발견 웹앱
 
 - React로 가게 발견 피드, 지도·상세 화면, 쿠폰과 저장한 가게를 모아 보는 내 활동 화면을 구성했습니다.
 - 추천·접근성 제보·점주 승인·제휴 쿠폰을 API로 연결했습니다. 로컬에서는 SQLite, 배포 환경에서는 Cloudflare D1에 데이터를 저장합니다.
