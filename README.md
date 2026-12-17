@@ -1,8 +1,8 @@
 <p align="center">
   <img src="./assets/profile-terminal.svg" alt="김예솔 · 웹 개발자. 구매자 화면, 가게 지도, 3D 재고 지도를 API와 데이터베이스에 연결한 프로젝트를 소개합니다." width="100%" />
 </p>
-<p align="center"><strong>화면 설계부터 API·DB 연동까지 구현하는 풀스택 개발자 김예솔입니다.</strong></p>
-<p align="center"><a href="https://fossil-whistle-9d8.notion.site/42afde520e7f8078b11df190cc034d98">노션 포트폴리오 ↗</a></p>
+<p align="center"><strong>사용자가 필요한 정보를 쉽게 찾고 다음 행동으로 이어갈 수 있도록 웹 서비스를 만드는 풀스택 개발자 김예솔입니다.</strong></p>
+<p align="center">프로젝트의 상세 내용은 <a href="https://fossil-whistle-9d8.notion.site/42afde520e7f8078b11df190cc034d98">노션 포트폴리오 ↗</a>에서 확인하실 수 있습니다.</p>
 
 ## 🧰 기술 스택
 
