@@ -1,4 +1,6 @@
-<h1 align="center">ykim453 · 웹 개발자</h1>
+<p align="center">
+  <img src="./assets/profile-banner.png" alt="김예솔 · 웹 개발자. 캠퍼스 리마켓에서 MySQL과 Spring Boot를 거쳐 React 화면에 상품 가격을 표시하는 흐름." width="100%" />
+</p>
 <p align="center">검색과 지도처럼 사용자가 정보를 찾는 화면을 만들고, 화면에 필요한 데이터를 API로 연결하는 웹 개발자입니다.</p>
 <p align="center"><a href="https://github.com/eorha456-bot/Campus-Remarket">캠퍼스 리마켓</a>에서는 구매자 화면을 설계하고, Spring Boot와 MyBatis에서 조회한 상품 가격이 React 화면에 올바르게 표시되는지 검증했습니다. <a href="https://github.com/ykim453/hidden-gem">숨은 보석</a>에서는 가게 탐색 지도와 추천 폼의 주소 검색을 구현했습니다.</p>
 <p align="center"><a href="https://fossil-whistle-9d8.notion.site/42afde520e7f8078b11df190cc034d98">노션 포트폴리오 ↗</a></p>
