@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile-project-banner.svg" alt="김예솔 · 웹 개발자. 대표 프로젝트는 캠퍼스 리마켓, 정보처리기사 오답노트, 숨은 보석입니다. 오른쪽 그래프는 화면과 API, 데이터베이스의 연결을 보여줍니다." width="100%" />
+  <img src="./assets/profile-gallery-banner.svg" alt="김예솔 · 웹 개발자. 오른쪽 그래프에 화면, API, 데이터베이스가 연결되는 흐름을 담았습니다." width="100%" />
 </p>
 <p align="center"><strong>사용자가 필요한 정보를 쉽게 찾고 다음 행동으로 이어갈 수 있도록 웹 서비스를 만드는 풀스택 개발자 김예솔입니다.</strong></p>
 <p align="center">프로젝트의 상세 내용은 <a href="https://fossil-whistle-9d8.notion.site/42afde520e7f8078b11df190cc034d98">노션 포트폴리오 ↗</a>에서 확인하실 수 있습니다.</p>
@@ -12,6 +12,45 @@
 - **데이터베이스·배포** · MySQL, SQLite, Cloudflare D1, Docker Compose
 
 ## 🚀 대표 프로젝트
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/eorha456-bot/Campus-Remarket"><img src="./assets/projects/campus-remarket.jpg" width="100%" alt="대학교 열람실의 중고 교재와 노트북" /></a><br />
+      <a href="https://github.com/eorha456-bot/Campus-Remarket"><strong>캠퍼스 리마켓</strong></a><br />
+      캠퍼스 중고거래·학교생활 플랫폼
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/ykim453/jeongcheogi-note-mysql"><img src="./assets/projects/exam-notes.jpg" width="100%" alt="객관식 문제를 복습하는 노트와 펜" /></a><br />
+      <a href="https://github.com/ykim453/jeongcheogi-note-mysql"><strong>정보처리기사 오답노트</strong></a><br />
+      필기 기출 풀이와 오답 복습 웹앱
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/ykim453/hidden-gem"><img src="./assets/projects/hidden-gem.jpg" width="100%" alt="동네 골목의 작은 카페와 지도 핀" /></a><br />
+      <a href="https://github.com/ykim453/hidden-gem"><strong>숨은 보석</strong></a><br />
+      동네 가게 발견과 접근성 제보 웹앱
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/ykim453/k-lingo"><img src="./assets/projects/k-lingo.jpg" width="100%" alt="헤드폰과 영상 학습 화면이 있는 책상" /></a><br />
+      <a href="https://github.com/ykim453/k-lingo"><strong>K-링고</strong></a><br />
+      영상과 받아쓰기로 배우는 한국어 웹앱
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/ykim453/lab-material-locator"><img src="./assets/projects/lab-locator.jpg" width="100%" alt="실습실의 부품 서랍과 강조된 재료 위치" /></a><br />
+      <a href="https://github.com/ykim453/lab-material-locator"><strong>실습실 재료찾기</strong></a><br />
+      재료 검색과 3D 보관 지도
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/ykim453/until-morning"><img src="./assets/projects/wakesafe.jpg" width="100%" alt="배터리 표시와 아침 알람을 보여주는 휴대폰" /></a><br />
+      <a href="https://github.com/ykim453/until-morning"><strong>WakeSafe(아침까지)</strong></a><br />
+      배터리 잔량을 예측하는 Android 알람
+    </td>
+  </tr>
+</table>
 
 ### 🎓 캠퍼스 리마켓 · 캠퍼스 중고거래·학교생활 플랫폼
 

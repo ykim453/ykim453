@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="680" viewBox="0 0 1280 680" role="img" aria-labelledby="banner-title banner-desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="652" viewBox="0 0 1280 652" role="img" aria-labelledby="banner-title banner-desc">
   <title id="banner-title">김예솔 · Web Developer</title>
-  <desc id="banner-desc">김예솔의 대표 프로젝트인 캠퍼스 리마켓, 정보처리기사 오답노트, 숨은 보석을 소개합니다. 오른쪽에서 화면, API, 데이터베이스를 연결한 흐름을 보여줍니다.</desc>
+  <desc id="banner-desc">김예솔의 GitHub 프로필 배너입니다. 오른쪽 그래프에서 프로젝트의 화면, API, 데이터베이스가 연결되는 흐름을 보여줍니다.</desc>
   <defs>
     <linearGradient id="frame" x2="1" y2="0.5" gradientUnits="objectBoundingBox">
       <stop stop-color="#53D3BE"/>
@@ -28,16 +28,16 @@
     <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
       <circle cx="10" cy="12" r="1.15" fill="#6794B6" opacity=".17"/>
     </pattern>
-    <clipPath id="panel"><rect x="2" y="2" width="1276" height="606" rx="23"/></clipPath>
-    <clipPath id="ticker-window"><rect x="4" y="621" width="1272" height="53" rx="26"/></clipPath>
+    <clipPath id="panel"><rect x="2" y="2" width="1276" height="578" rx="23"/></clipPath>
+    <clipPath id="ticker-window"><rect x="4" y="593" width="1272" height="53" rx="26"/></clipPath>
     <linearGradient id="ticker-fade">
       <stop stop-color="white" stop-opacity="0"/>
       <stop offset=".085" stop-color="white"/>
       <stop offset=".91" stop-color="white"/>
       <stop offset="1" stop-color="white" stop-opacity="0"/>
     </linearGradient>
-    <mask id="ticker-mask" maskUnits="userSpaceOnUse" x="3" y="620" width="1274" height="55">
-      <rect x="3" y="620" width="1274" height="55" fill="url(#ticker-fade)"/>
+    <mask id="ticker-mask" maskUnits="userSpaceOnUse" x="3" y="592" width="1274" height="55">
+      <rect x="3" y="592" width="1274" height="55" fill="url(#ticker-fade)"/>
     </mask>
     <g id="stack-track">
       <g transform="translate(0.0 0)"><path d="M 7 0 l 7 7 -7 7 -7 -7 Z" fill="#58E6CF"/><text x="24" y="14" fill="#DAE6F5">React</text></g>
@@ -55,8 +55,6 @@
     .mono {font-family:ui-monospace,"Cascadia Mono",Consolas,"SFMono-Regular",monospace}
     .ko {font-family:"Malgun Gothic","Apple SD Gothic Neo","Noto Sans CJK KR","Noto Sans KR",sans-serif}
     .prompt {font-size:21px;letter-spacing:.2px}
-    .small {font-size:15px}
-    .project {font-size:22px;font-weight:700}
     .stage {font-size:17px}
     .axis {font-size:14px;letter-spacing:2px;font-weight:700}
     .wire {fill:none;stroke-width:1.6;opacity:.33}
@@ -102,10 +100,6 @@
     .mesh-signal {fill:none;stroke-width:2.15;stroke-linecap:round;stroke-dasharray:9 91;stroke-dashoffset:11;animation:mesh-travel 4.4s linear infinite;opacity:0}
     .mesh-dot {opacity:.42;animation:mesh-pulse 4.4s ease-in-out infinite}
     .mesh-dot-rest {opacity:.43}
-    .project-tint {fill:var(--project-color);opacity:.055;animation:project-focus 4.65s ease-in-out var(--project-delay) infinite}
-    .project-dot {fill:var(--project-color);opacity:.45;animation:project-led 4.65s ease-in-out var(--project-delay) infinite}
-    .project-rail {fill:none;stroke:var(--project-color);stroke-width:1;opacity:.23}
-    .project-signal {fill:none;stroke:var(--project-color);stroke-width:2.3;stroke-linecap:round;stroke-dasharray:25 75;stroke-dashoffset:27;opacity:0;animation:project-travel 4.65s ease-out var(--project-delay) infinite}
     @keyframes mesh-travel {
       0% {stroke-dashoffset:11;opacity:0}
       6% {opacity:.82}
@@ -116,33 +110,19 @@
       0%,56%,100% {opacity:.34}
       13%,29% {opacity:1}
     }
-    @keyframes project-focus {
-      0%,44%,100% {opacity:.055}
-      11%,24% {opacity:.145}
-    }
-    @keyframes project-led {
-      0%,44%,100% {opacity:.41}
-      11%,24% {opacity:1}
-    }
-    @keyframes project-travel {
-      0% {stroke-dashoffset:27;opacity:0}
-      8% {opacity:.94}
-      32% {stroke-dashoffset:-100;opacity:.9}
-      40%,100% {stroke-dashoffset:-125;opacity:0}
-    }
     @media (prefers-reduced-motion: reduce) {
-      .mesh-signal,.mesh-dot,.project-tint,.project-dot,.project-signal {animation:none}
+      .mesh-signal,.mesh-dot {animation:none}
     }
   </style>
   <g clip-path="url(#panel)">
-    <rect width="1280" height="611" fill="url(#body)"/>
-    <rect y="55" width="1280" height="555" fill="url(#left-glow)"/>
-    <rect y="55" width="1280" height="555" fill="url(#right-glow)"/>
-    <rect y="55" width="1280" height="555" fill="url(#grid)"/>
+    <rect width="1280" height="583" fill="url(#body)"/>
+    <rect y="55" width="1280" height="527" fill="url(#left-glow)"/>
+    <rect y="55" width="1280" height="527" fill="url(#right-glow)"/>
+    <rect y="55" width="1280" height="527" fill="url(#grid)"/>
     <path d="M 2 2 H 1278 V 55 H 2 Z" fill="#171F2D"/>
     <path d="M 2 55.5 H 1278" stroke="url(#frame)" stroke-opacity=".56"/>
   </g>
-  <rect x="2" y="2" width="1276" height="606" rx="23" fill="none" stroke="url(#frame)" stroke-width="2"/>
+  <rect x="2" y="2" width="1276" height="578" rx="23" fill="none" stroke="url(#frame)" stroke-width="2"/>
   <g class="mono">
     <circle cx="34" cy="29" r="6.7" fill="#F1847C"/>
     <circle cx="58" cy="29" r="6.7" fill="#EFC875"/>
@@ -152,7 +132,7 @@
     <circle cx="1143" cy="29" r="4.5" fill="#68E4AB" class="status-core"/>
     <text x="1160" y="35" font-size="16" fill="#A8B9CA">web dev</text>
   </g>
-  <g>
+  <g transform="translate(0 17)">
     <text x="68" y="129" class="mono prompt" fill="#E2EAF5"><tspan fill="#5CE5CA">$</tspan> whoami</text>
     <rect x="172" y="113" width="11" height="19" rx="1" fill="#70E8D5" class="cursor"/>
     <text x="62" y="242" class="ko" fill="#F2F7FE" font-size="90" font-weight="700" letter-spacing="-5">김예솔</text>
@@ -161,31 +141,6 @@
     <text x="69" y="348" class="ko" fill="#BCCDE0" font-size="23">화면을 설계하고 필요한 데이터를 연결합니다.</text>
     <text x="69" y="411" class="mono prompt" fill="#E2EAF5"><tspan fill="#5CE5CA">$</tspan> cat stack.txt</text>
     <text x="69" y="447" class="mono" fill="#8EC9FA" font-size="20">React <tspan fill="#718BA5">·</tspan> Java <tspan fill="#718BA5">·</tspan> Spring Boot <tspan fill="#718BA5">·</tspan> ASP.NET Core</text>
-    <path d="M 69 477 H 636 M 236 500 V 553 M 464 500 V 553" stroke="#5E869F" stroke-opacity=".46"/>
-    <g transform="translate(69 0)" style="--project-color:#6DE1CE;--project-delay:0s">
-      <rect x="-10" y="490" width="170" height="78" rx="8" class="project-tint"/>
-      <circle cx="147" cy="510" r="3.4" class="project-dot"/>
-      <text y="513" class="ko small" fill="#A2B9D1">구매자 화면 설계</text>
-      <text y="543" class="ko project" style="font-size:22px" fill="#EEF4FC">캠퍼스 리마켓</text>
-      <path d="M 0 557 H 151" class="project-rail"/>
-      <path d="M 0 557 H 151" pathLength="100" class="project-signal"/>
-    </g>
-    <g transform="translate(254 0)" style="--project-color:#8BBEFF;--project-delay:1.55s">
-      <rect x="-10" y="490" width="210" height="78" rx="8" class="project-tint"/>
-      <circle cx="187" cy="510" r="3.4" class="project-dot"/>
-      <text y="513" class="ko small" fill="#A2B9D1">기출 문제·오답 복습</text>
-      <text y="543" class="ko project" style="font-size:18px" fill="#EEF4FC">정보처리기사 오답노트</text>
-      <path d="M 0 557 H 191" class="project-rail"/>
-      <path d="M 0 557 H 191" pathLength="100" class="project-signal"/>
-    </g>
-    <g transform="translate(480 0)" style="--project-color:#C5A7FF;--project-delay:3.1s">
-      <rect x="-10" y="490" width="169" height="78" rx="8" class="project-tint"/>
-      <circle cx="146" cy="510" r="3.4" class="project-dot"/>
-      <text y="513" class="ko small" fill="#A2B9D1">지도 탐색·주소 검색</text>
-      <text y="543" class="ko project" style="font-size:22px" fill="#EEF4FC">숨은 보석</text>
-      <path d="M 0 557 H 150" class="project-rail"/>
-      <path d="M 0 557 H 150" pathLength="100" class="project-signal"/>
-    </g>
   </g>
   <g>
     <rect x="660" y="103" width="560" height="449" rx="26" fill="#101725" fill-opacity=".42" stroke="#809FC3" stroke-opacity=".18"/>
@@ -389,9 +344,9 @@
       </g>
     </g>
   </g>
-  <rect x="3" y="620" width="1274" height="55" rx="27.5" fill="#101827" stroke="#3C526B" stroke-width="1.5"/>
+  <rect x="3" y="592" width="1274" height="55" rx="27.5" fill="#101827" stroke="#3C526B" stroke-width="1.5"/>
   <g clip-path="url(#ticker-window)" mask="url(#ticker-mask)" class="mono" font-size="18">
-    <g transform="translate(23 641)">
+    <g transform="translate(23 613)">
       <g class="ticker">
         <use href="#stack-track"/>
         <use href="#stack-track" x="1676"/>
