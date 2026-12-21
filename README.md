@@ -40,8 +40,8 @@
   </tr>
   <tr>
     <td colspan="2" align="center" valign="top">
-      <a href="https://github.com/ykim453/ykim453/blob/main/projects/wordbaro.md"><img src="./assets/projects/wordbaro.png" width="50%" alt="워드바로 Windows에서 파일을 끌어 놓고 최근 문서와 즐겨찾기를 여는 첫 화면" /></a><br />
-      <a href="https://github.com/ykim453/ykim453/blob/main/projects/wordbaro.md"><strong>워드바로</strong></a><br />
+      <a href="https://github.com/ykim453/wordbaro"><img src="./assets/projects/wordbaro.png" width="50%" alt="워드바로 Windows에서 파일을 끌어 놓고 최근 문서와 즐겨찾기를 여는 첫 화면" /></a><br />
+      <a href="https://github.com/ykim453/wordbaro"><strong>워드바로</strong></a><br />
       모바일과 Windows에서 쓰는 문서 뷰어
     </td>
   </tr>
@@ -92,7 +92,7 @@
 
 `Flutter` · `Dart` · `Android` · `C#` · `WPF`
 
-[워드바로 화면과 구현 과정 →](https://github.com/ykim453/ykim453/blob/main/projects/wordbaro.md)
+[워드바로 저장소 →](https://github.com/ykim453/wordbaro)
 
 ## 🗂️ 개발 실습
 
