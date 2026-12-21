@@ -45,9 +45,9 @@
       재료 검색과 3D 보관 지도
     </td>
     <td width="50%" align="center" valign="top">
-      <a href="https://github.com/ykim453/until-morning"><img src="./assets/projects/wakesafe.webp" width="100%" alt="아침까지에서 영상을 계속 재생할 때와 30분만 재생할 때의 기상 시각 예상 배터리 잔량 비교" /></a><br />
-      <a href="https://github.com/ykim453/until-morning"><strong>WakeSafe(아침까지)</strong></a><br />
-      배터리 잔량을 예측하는 Android 알람
+      <a href="https://github.com/ykim453/ykim453/blob/main/projects/wordbaro.md"><img src="./assets/projects/wordbaro.png" width="100%" alt="워드바로 Windows에서 파일을 끌어 놓고 최근 문서와 즐겨찾기를 여는 첫 화면" /></a><br />
+      <a href="https://github.com/ykim453/ykim453/blob/main/projects/wordbaro.md"><strong>워드바로</strong></a><br />
+      모바일과 Windows에서 쓰는 문서 뷰어
     </td>
   </tr>
 </table>
@@ -99,14 +99,14 @@
 
 [실습실 재료찾기 이용하기 ↗](https://lab-material-locator.buzzytune8193.chatgpt.site/) · [실습실 재료찾기 저장소 →](https://github.com/ykim453/lab-material-locator)
 
-### 🌙 WakeSafe(아침까지) · 배터리 잔량을 예측하는 Android 알람 앱
+### 📖 워드바로 · 모바일과 Windows용 문서 뷰어
 
-- 기상 시각과 영상 재생 시간을 입력하면 예상 배터리 잔량과 방전 시각, 아침에 10%를 남길 수 있는 최대 시청 시간을 계산합니다.
-- Flutter 화면과 Kotlin의 AlarmManager를 연결했습니다. 앱을 다시 열 때 저장된 알람을 확인해 예약 시각이 10분 넘게 지난 알람은 취소합니다.
+- PDF 페이지와 한글·Word 문서의 본문, Excel 시트의 셀 값을 기기에서 바로 읽을 수 있습니다.
+- 모바일에서는 파일 이름과 내용이 모두 같으면 기존 사본과 즐겨찾기를 유지합니다. 이름이 같아도 내용이 달라지면 새 사본을 만들어 이전 문서도 다시 열 수 있습니다.
 
-`Flutter` · `Dart` · `Kotlin` · `Android`
+`Flutter` · `Dart` · `Android` · `C#` · `WPF`
 
-[WakeSafe 저장소 →](https://github.com/ykim453/until-morning) · [Android 설치 파일과 사용 안내 ↗](https://github.com/ykim453/until-morning/releases/tag/v1.0.0)
+[워드바로 화면과 구현 과정 →](https://github.com/ykim453/ykim453/blob/main/projects/wordbaro.md)
 
 ## 🗂️ 개발 실습
 
