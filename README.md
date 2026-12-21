@@ -39,13 +39,8 @@
     </td>
   </tr>
   <tr>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/ykim453/lab-material-locator"><img src="./assets/projects/lab-locator.webp" width="100%" alt="실습실 재료찾기의 3D 보관 지도와 P-A1 서랍 재고 목록" /></a><br />
-      <a href="https://github.com/ykim453/lab-material-locator"><strong>실습실 재료찾기</strong></a><br />
-      재료 검색과 3D 보관 지도
-    </td>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/ykim453/ykim453/blob/main/projects/wordbaro.md"><img src="./assets/projects/wordbaro.png" width="100%" alt="워드바로 Windows에서 파일을 끌어 놓고 최근 문서와 즐겨찾기를 여는 첫 화면" /></a><br />
+    <td colspan="2" align="center" valign="top">
+      <a href="https://github.com/ykim453/ykim453/blob/main/projects/wordbaro.md"><img src="./assets/projects/wordbaro.png" width="50%" alt="워드바로 Windows에서 파일을 끌어 놓고 최근 문서와 즐겨찾기를 여는 첫 화면" /></a><br />
       <a href="https://github.com/ykim453/ykim453/blob/main/projects/wordbaro.md"><strong>워드바로</strong></a><br />
       모바일과 Windows에서 쓰는 문서 뷰어
     </td>
@@ -90,15 +85,6 @@
 
 [K-링고 이용하기 ↗](https://k-lingo-korean-house.buzzytune8193.chatgpt.site/) · [K-링고 저장소 →](https://github.com/ykim453/k-lingo)
 
-### 🧪 실습실 재료찾기 · 3D 실습 재고 지도
-
-- 재료를 검색하면 3D 보관 지도에서 해당 서랍이 강조되고, 규격과 재고 수량을 확인할 수 있습니다.
-- 재료 등록·이동 이력을 남기고, 엑셀·CSV를 가져오기 전에 중복과 수량 오류를 표시합니다.
-
-`JavaScript` · `HTML Canvas` · `Cloudflare Workers & D1`
-
-[실습실 재료찾기 이용하기 ↗](https://lab-material-locator.buzzytune8193.chatgpt.site/) · [실습실 재료찾기 저장소 →](https://github.com/ykim453/lab-material-locator)
-
 ### 📖 워드바로 · 모바일과 Windows용 문서 뷰어
 
 - PDF 페이지와 한글·Word 문서의 본문, Excel 시트의 셀 값을 기기에서 바로 읽을 수 있습니다.
@@ -117,5 +103,3 @@
 | 받아쓰기 채점 API와 회원 학습 기록 저장 | [C# · ASP.NET Core](https://github.com/ykim453/k-lingo/blob/main/CoursePractice.cs) |
 | 가게 목록과 지도 연결, 지역·업종 필터, 상세 화면 전환 | [React](https://github.com/ykim453/hidden-gem/tree/main/public/features) |
 | 로컬 HTTP 서버에서 API 실행, SQLite 연결과 마이그레이션 적용 | [Node.js · SQLite](https://github.com/ykim453/hidden-gem/blob/main/server.mjs) |
-| 3D 보관 지도 그리기, 서랍 선택과 검색 결과 강조 | [JavaScript · Canvas](https://github.com/ykim453/lab-material-locator/blob/main/dist/scene.js) |
-| 재고 저장 API와 버전 비교를 통한 동시 저장 충돌 처리 | [Cloudflare Workers · D1](https://github.com/ykim453/lab-material-locator/blob/main/worker.mjs) |
