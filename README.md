@@ -55,7 +55,7 @@
 
 `Java` · `Spring Boot` · `MyBatis` · `MySQL` · `Docker Compose`
 
-[캠퍼스 리마켓 저장소 →](https://github.com/eorha456-bot/Campus-Remarket) · [캠퍼스 리마켓 이용하기 ↗](https://cammarket.up.railway.app/)
+[![캠퍼스 리마켓 저장소](https://img.shields.io/badge/%EC%A0%80%EC%9E%A5%EC%86%8C-24292f?style=for-the-badge&logo=github)](https://github.com/eorha456-bot/Campus-Remarket) · [![캠퍼스 리마켓 이용하기](https://img.shields.io/badge/%EC%9D%B4%EC%9A%A9%ED%95%98%EA%B8%B0-0969da?style=for-the-badge)](https://cammarket.up.railway.app/)
 
 ### 📝 정보처리기사 오답노트 · 필기 기출 복습 웹앱
 
@@ -64,7 +64,7 @@
 
 `C#` · `ASP.NET Core` · `SQLite` · `Docker` · `Render`
 
-[정보처리기사 오답노트 이용하기 ↗](https://jeongcheogi-study.onrender.com/#library) · [정보처리기사 오답노트 저장소 →](https://github.com/ykim453/jeongcheogi-note-mysql)
+[![정보처리기사 오답노트 저장소](https://img.shields.io/badge/%EC%A0%80%EC%9E%A5%EC%86%8C-24292f?style=for-the-badge&logo=github)](https://github.com/ykim453/jeongcheogi-note-mysql) · [![정보처리기사 오답노트 이용하기](https://img.shields.io/badge/%EC%9D%B4%EC%9A%A9%ED%95%98%EA%B8%B0-0969da?style=for-the-badge)](https://jeongcheogi-study.onrender.com/#library)
 
 ### 💎 숨은 보석 · 동네 가게 발견 웹앱
 
@@ -74,7 +74,7 @@
 
 `JavaScript` · `React` · `Node.js` · `SQLite` · `Cloudflare Workers & D1`
 
-[숨은 보석 이용하기 ↗](https://yeopgage-swap-demo.buzzytune8193.chatgpt.site/) · [숨은 보석 저장소 →](https://github.com/ykim453/hidden-gem)
+[![숨은 보석 저장소](https://img.shields.io/badge/%EC%A0%80%EC%9E%A5%EC%86%8C-24292f?style=for-the-badge&logo=github)](https://github.com/ykim453/hidden-gem) · [![숨은 보석 이용하기](https://img.shields.io/badge/%EC%9D%B4%EC%9A%A9%ED%95%98%EA%B8%B0-0969da?style=for-the-badge)](https://yeopgage-swap-demo.buzzytune8193.chatgpt.site/)
 
 ### 🌐 K-링고 (K-Lingo) · 한국어 학습 웹앱
 
@@ -83,7 +83,7 @@
 
 `C#` · `ASP.NET Core` · `MySQL` · `JavaScript`
 
-[K-링고 이용하기 ↗](https://k-lingo-korean-house.buzzytune8193.chatgpt.site/) · [K-링고 저장소 →](https://github.com/ykim453/k-lingo)
+[![K-링고 저장소](https://img.shields.io/badge/%EC%A0%80%EC%9E%A5%EC%86%8C-24292f?style=for-the-badge&logo=github)](https://github.com/ykim453/k-lingo) · [![K-링고 이용하기](https://img.shields.io/badge/%EC%9D%B4%EC%9A%A9%ED%95%98%EA%B8%B0-0969da?style=for-the-badge)](https://k-lingo-korean-house.buzzytune8193.chatgpt.site/)
 
 ### 📖 워드바로 · 모바일과 Windows용 문서 뷰어
 
@@ -92,7 +92,7 @@
 
 `Flutter` · `Dart` · `Android` · `C#` · `WPF`
 
-[워드바로 저장소 →](https://github.com/ykim453/wordbaro)
+[![워드바로 저장소](https://img.shields.io/badge/%EC%A0%80%EC%9E%A5%EC%86%8C-24292f?style=for-the-badge&logo=github)](https://github.com/ykim453/wordbaro)
 
 ## 🗂️ 개발 실습
 
