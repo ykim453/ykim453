@@ -103,3 +103,5 @@
 | 받아쓰기 채점 API와 회원 학습 기록 저장 | [C# · ASP.NET Core](https://github.com/ykim453/k-lingo/blob/main/CoursePractice.cs) |
 | 가게 목록과 지도 연결, 지역·업종 필터, 상세 화면 전환 | [React](https://github.com/ykim453/hidden-gem/tree/main/public/features) |
 | 로컬 HTTP 서버에서 API 실행, SQLite 연결과 마이그레이션 적용 | [Node.js · SQLite](https://github.com/ykim453/hidden-gem/blob/main/server.mjs) |
+| Python·Django 개발 실습 | Python · Django |
+| 모바일 문서 뷰어 구성 | [Flutter · Dart](https://github.com/ykim453/wordbaro) |
