@@ -6,7 +6,7 @@
 
 ## 🧰 기술 스택
 
-- **백엔드** · Java, Spring Boot, C#, ASP.NET Core, Node.js, Cloudflare Workers
+- **백엔드** · Java, Spring Boot, C#, ASP.NET Core, Node.js, Cloudflare Workers, Python, Django
 - **프런트엔드** · JavaScript, React, HTML/CSS, 반응형 UI
 - **모바일** · Flutter, Dart, Kotlin, Android
 - **데이터베이스·배포** · MySQL, SQLite, Cloudflare D1, Docker Compose
