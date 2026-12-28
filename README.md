@@ -6,18 +6,33 @@
 
 ## 🧰 기술 스택
 
-- **백엔드** · Java, Spring Boot, C#, ASP.NET Core, Node.js, Cloudflare Workers, Python, Django
-- **프런트엔드** · JavaScript, React, HTML/CSS, 반응형 UI
-- **모바일** · Flutter, Dart, Kotlin, Android
-- **데이터베이스·배포** · MySQL, SQLite, Cloudflare D1, Docker Compose
+- **백엔드** · Java, Spring Boot, MyBatis, Python, Django, Node.js, Cloudflare Workers
+- **프런트엔드** · JavaScript, React, TanStack Query, HTML/CSS, 반응형 UI
+- **모바일 · 데스크톱** · Flutter, Dart, Kotlin, Android, C#, WPF
+- **데이터베이스 · 배포** · MySQL, SQLite, Cloudflare D1, Docker, Render
+
+---
+
+## 📋 한눈에 보는 프로젝트
+
+| 프로젝트 | 구분 · 핵심 역할 | 스택 | 링크 |
+| --- | --- | --- | --- |
+| **⭐ 캠퍼스 리마켓** | 4인 팀 · React 구매자 화면·예약 상태 동기화·학교 일정·시연 패키징 | Java 25 · Spring Boot 4 · MyBatis · React 19 · MySQL/TiDB | [GitHub](https://github.com/ykim453/Campus-Remarket) · [배포링크](https://campus-remarket-t6vk.onrender.com) · [트러블슈팅](https://github.com/ykim453/Campus-Remarket/blob/main/docs/%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85.md) |
+| **📝 정보처리기사 오답노트** | 개인 · 기출 풀이·오답 메모·Cache Storage 캐시·Django 백엔드 전환 | Python 3.12 · Django 5.1 · SQLite · Gemini API · Docker · Render | [GitHub](https://github.com/ykim453/jeongcheogi-note-mysql) · [배포링크](https://jeongcheogi-study.onrender.com/#library) · [API](https://github.com/ykim453/jeongcheogi-note-mysql/blob/main/docs/API.md) |
+| **💎 숨은 보석** | 4인 팀 · React 가게 발견 피드·지도 연결·카카오 주소 검색 자동 입력 | React · JavaScript · Node.js · Cloudflare Workers · D1 · SQLite | [GitHub](https://github.com/ykim453/hidden-gem) · [배포링크](https://yeopgage-swap-demo.buzzytune8193.chatgpt.site/) · [API](https://github.com/ykim453/hidden-gem/blob/main/docs/API.md) |
+| **🌐 K-링고 (K-Lingo)** | 개인 · 영상 받아쓰기 자동 채점·자유 작문 피드백·Django 백엔드 전환 | Python 3.12 · Django 5.1 · MySQL · JavaScript | [GitHub](https://github.com/ykim453/k-lingo) · [배포링크](https://k-lingo-korean-house.buzzytune8193.chatgpt.site/) · [API](https://github.com/ykim453/k-lingo/blob/main/docs/API.md) |
+| **📖 워드바로** | 개인 · Android·Windows 오프라인 문서 뷰어·중복 사본 관리 (`v1.1.0`) | Flutter · Dart · Android PdfRenderer · C# · WPF | [GitHub](https://github.com/ykim453/wordbaro) · [트러블슈팅](https://github.com/ykim453/wordbaro/blob/main/docs/%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85.md) |
+| **📱 Project Showcase** | 개인 · Android 앱 3종(Shadow Sound · 빛나길 · ScrollStop) 웹 시연·APK | Kotlin · Android · TFLite(YAMNet) · Local VPN · GitHub Pages | [GitHub](https://github.com/ykim453/project-showcase) · [웹 시연](https://ykim453.github.io/project-showcase/) |
+
+---
 
 ## 🚀 프로젝트 모음
 
 <table>
   <tr>
     <td width="50%" align="center" valign="top">
-      <a href="https://github.com/eorha456-bot/Campus-Remarket"><img src="./assets/projects/campus-remarket.webp" width="100%" alt="캠퍼스 리마켓의 판매 배너와 가격·거래 장소가 표시된 상품 카드" /></a><br />
-      <strong>⭐ 대표 프로젝트</strong> · <a href="https://github.com/eorha456-bot/Campus-Remarket"><strong>캠퍼스 리마켓</strong></a><br />
+      <a href="https://github.com/ykim453/Campus-Remarket"><img src="./assets/projects/campus-remarket.webp" width="100%" alt="캠퍼스 리마켓의 판매 배너와 가격·거래 장소가 표시된 상품 카드" /></a><br />
+      <strong>⭐ 대표 프로젝트</strong> · <a href="https://github.com/ykim453/Campus-Remarket"><strong>캠퍼스 리마켓</strong></a><br />
       캠퍼스 중고거래·학교생활 플랫폼
     </td>
     <td width="50%" align="center" valign="top">
@@ -49,20 +64,20 @@
 
 ### 🎓 캠퍼스 리마켓 · 캠퍼스 중고거래·학교생활 플랫폼
 
-- 학생, 사장·매니저, 관리자 역할별 화면과 학교 이메일 인증을 적용했습니다.
-- Spring Boot와 MySQL로 거래·회원·학교생활 데이터를 처리하고, Docker Compose로 앱과 DB를 함께 실행할 수 있게 구성했습니다.
-- **내가 맡은 기능** · 학생이 상품을 찾고 예약하는 화면을 설계하고, 가격·거래 장소·판매 상태를 한눈에 볼 수 있도록 상품 카드를 구성했습니다.
+- 학생, 사장·매니저, 관리자 4역할 화면과 대학 이메일 인증·학교 범위(`CampusScope`) 격리를 적용했습니다.
+- Spring Boot 4 + MyBatis + MySQL/TiDB 백엔드와 React 19 SPA를 단일 앱으로 통합해 Render + TiDB에 상시 배포했습니다.
+- **내가 맡은 기능** · React 구매자 화면과 학교 일정 달력을 구현하고, 직거래 예약 성공 시 목록·상세·거래내역 TanStack Query 캐시를 일괄 무효화해 상태 동기화를 검증했습니다.
 
-`Java` · `Spring Boot` · `MyBatis` · `MySQL` · `Docker Compose`
+`Java 25` · `Spring Boot 4` · `MyBatis` · `React 19` · `TanStack Query 5` · `MySQL / TiDB` · `Docker`
 
-[![캠퍼스 리마켓 저장소](https://img.shields.io/badge/%EC%A0%80%EC%9E%A5%EC%86%8C-24292f?style=for-the-badge&logo=github)](https://github.com/eorha456-bot/Campus-Remarket) · [![캠퍼스 리마켓 이용하기](https://img.shields.io/badge/%EC%9D%B4%EC%9A%A9%ED%95%98%EA%B8%B0-0969da?style=for-the-badge)](https://cammarket.up.railway.app/)
+[![캠퍼스 리마켓 저장소](https://img.shields.io/badge/%EC%A0%80%EC%9E%A5%EC%86%8C-24292f?style=for-the-badge&logo=github)](https://github.com/ykim453/Campus-Remarket) · [![캠퍼스 리마켓 이용하기](https://img.shields.io/badge/%EC%9D%B4%EC%9A%A9%ED%95%98%EA%B8%B0-0969da?style=for-the-badge)](https://campus-remarket-t6vk.onrender.com)
 
 ### 📝 정보처리기사 오답노트 · 필기 기출 복습 웹앱
 
-- 회차별로 기출 문제를 찾아보고, 틀린 문제에 메모를 남겨 과목별로 다시 풀 수 있습니다.
-- 기출 회차 목록은 SQLite에서 읽고, 개인 메모와 날짜별 복습 기록은 사용 중인 브라우저에 저장합니다.
+- 21개 회차(2,100문항) 자체 모의고사와 기출 오답 메모·날짜별 복습 달력을 로그인 없이 바로 이용할 수 있습니다.
+- 회차·버전별 Cache Storage 캐싱으로 재방문 시 문항 재요청을 1회 → 0회로 줄였으며, 백엔드를 **Python 3.12 · Django 5.1**로 전환하고 `manage.py test` 11건으로 검증했습니다.
 
-`C#` · `ASP.NET Core` · `SQLite` · `Docker` · `Render`
+`Python 3.12` · `Django 5.1` · `SQLite` · `Gemini API` · `Docker` · `Render`
 
 [![정보처리기사 오답노트 저장소](https://img.shields.io/badge/%EC%A0%80%EC%9E%A5%EC%86%8C-24292f?style=for-the-badge&logo=github)](https://github.com/ykim453/jeongcheogi-note-mysql) · [![정보처리기사 오답노트 이용하기](https://img.shields.io/badge/%EC%9D%B4%EC%9A%A9%ED%95%98%EA%B8%B0-0969da?style=for-the-badge)](https://jeongcheogi-study.onrender.com/#library)
 
@@ -70,7 +85,7 @@
 
 - React로 가게 발견 피드, 지도·상세 화면, 쿠폰과 저장한 가게를 모아 보는 내 활동 화면을 구성했습니다.
 - 추천·접근성 제보·점주 승인·제휴 쿠폰을 API로 연결했습니다. 로컬에서는 SQLite, 배포 환경에서는 Cloudflare D1에 데이터를 저장합니다.
-- **내가 맡은 기능** · React로 가게 발견 피드와 지도 탐색 화면을 만들고, 가게 추천 폼에 카카오 주소 검색을 연결했습니다.
+- **내가 맡은 기능** · React로 가게 발견 피드와 지도 탐색 화면을 만들고, 가게 추천 폼에 카카오 주소 검색 및 동네 자동 입력을 연결했습니다.
 
 `JavaScript` · `React` · `Node.js` · `SQLite` · `Cloudflare Workers & D1`
 
@@ -78,30 +93,32 @@
 
 ### 🌐 K-링고 (K-Lingo) · 한국어 학습 웹앱
 
-- 영상과 자막을 연결해 원하는 구간을 반복 재생하고, 받아쓰기 답안을 자동으로 채점합니다.
-- 비회원 학습 기록은 브라우저에, 회원 학습 기록은 인증된 계정별로 MySQL에 저장합니다.
+- 영상과 자막을 연결해 원하는 구간을 반복 재생하고, 한글 NFC 정규화 기반 받아쓰기 자동 채점과 교정 위치를 제공합니다.
+- 비회원 학습 기록은 브라우저에, 회원 학습 기록은 `requestId` 멱등성 제어와 함께 MySQL에 저장하며, 백엔드를 **Python 3.12 · Django 5.1**로 전환해 14개 테스트로 검증했습니다.
 
-`C#` · `ASP.NET Core` · `MySQL` · `JavaScript`
+`Python 3.12` · `Django 5.1` · `MySQL` · `JavaScript` · `Docker`
 
 [![K-링고 저장소](https://img.shields.io/badge/%EC%A0%80%EC%9E%A5%EC%86%8C-24292f?style=for-the-badge&logo=github)](https://github.com/ykim453/k-lingo) · [![K-링고 이용하기](https://img.shields.io/badge/%EC%9D%B4%EC%9A%A9%ED%95%98%EA%B8%B0-0969da?style=for-the-badge)](https://k-lingo-korean-house.buzzytune8193.chatgpt.site/)
 
 ### 📖 워드바로 · 모바일과 Windows용 문서 뷰어
 
-- PDF 페이지와 한글·Word 문서의 본문, Excel 시트의 셀 값을 기기에서 바로 읽을 수 있습니다.
-- 모바일에서는 파일 이름과 내용이 모두 같으면 기존 사본과 즐겨찾기를 유지합니다. 이름이 같아도 내용이 달라지면 새 사본을 만들어 이전 문서도 다시 열 수 있습니다.
+- PDF 페이지와 한글(HWP/HWPX)·Word·PowerPoint·Excel 문서를 서버 업로드 없이 기기에서 바로 읽을 수 있습니다.
+- 모바일에서는 파일 이름과 내용 해시(SHA-256)를 비교해 중복 사본과 수정본을 구분 관리합니다.
 
 `Flutter` · `Dart` · `Android` · `C#` · `WPF`
 
 [![워드바로 저장소](https://img.shields.io/badge/%EC%A0%80%EC%9E%A5%EC%86%8C-24292f?style=for-the-badge&logo=github)](https://github.com/ykim453/wordbaro)
 
-## 🗂️ 개발 실습
+---
 
-| 실습 내용 | 분야 |
+## 🗂️ 개발 실습 및 핵심 코드
+
+| 구현 내용 | 분야 · 코드 |
 | --- | --- |
-| 회원·거래·학교생활 API와 사용자 역할별 기능 구성 | [Java · Spring Boot](https://github.com/eorha456-bot/Campus-Remarket/tree/main/src/main/java) |
-| SQL 매퍼로 회원·상품·거래 데이터 조회와 변경 | [MyBatis · MySQL](https://github.com/eorha456-bot/Campus-Remarket/tree/main/src/main/resources/mappers) |
-| 받아쓰기 채점 API와 회원 학습 기록 저장 | [C# · ASP.NET Core](https://github.com/ykim453/k-lingo/blob/main/CoursePractice.cs) |
+| 회원·거래·학교생활 API와 사용자 역할별 기능 구성 | [Java · Spring Boot](https://github.com/ykim453/Campus-Remarket/tree/main/src/main/java) |
+| SQL 매퍼로 회원·상품·거래 데이터 조회와 변경 | [MyBatis · MySQL](https://github.com/ykim453/Campus-Remarket/tree/main/src/main/resources/mappers) |
+| 기출 카탈로그 API·정적 사이트 내보내기·Gemini AI 추출 | [Python · Django (오답노트)](https://github.com/ykim453/jeongcheogi-note-mysql/blob/main/note/views.py) |
+| 한글 NFC 받아쓰기 채점 엔진과 `requestId` 멱등성 처리 | [Python · Django (K-링고)](https://github.com/ykim453/k-lingo/blob/main/klingo/grading.py) |
 | 가게 목록과 지도 연결, 지역·업종 필터, 상세 화면 전환 | [React](https://github.com/ykim453/hidden-gem/tree/main/public/features) |
 | 로컬 HTTP 서버에서 API 실행, SQLite 연결과 마이그레이션 적용 | [Node.js · SQLite](https://github.com/ykim453/hidden-gem/blob/main/server.mjs) |
-| 일정 목록과 등록·상세·수정·삭제 메뉴 구성 | Python · Django |
-| 모바일 문서 뷰어 구성 | [Flutter · Dart](https://github.com/ykim453/wordbaro) |
+| 모바일·Windows 오프라인 문서 뷰어 구성 | [Flutter · Dart · WPF](https://github.com/ykim453/wordbaro) |
