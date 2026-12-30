@@ -109,3 +109,17 @@
 | 가게 목록과 지도 연결, 지역·업종 필터, 상세 화면 전환 | [React](https://github.com/ykim453/hidden-gem/tree/main/public/features) |
 | 로컬 HTTP 서버에서 API 실행, SQLite 연결과 마이그레이션 적용 | [Node.js · SQLite](https://github.com/ykim453/hidden-gem/blob/main/server.mjs) |
 | 모바일·Windows 오프라인 문서 뷰어 구성 | [Flutter · Dart · WPF](https://github.com/ykim453/wordbaro) |
+
+---
+
+## 📝 Notion & Portfolio & Resume
+
+- 📚 [Notion](https://fossil-whistle-9d8.notion.site/42afde520e7f8078b11df190cc034d98) · 학습 기록과 프로젝트 소개
+- 💼 [Portfolio](https://drive.google.com/file/d/1ppcs8dBUa-g7oDze8BqkVCAEbdRgPZa3/view) · 프로젝트 포트폴리오 PDF
+- 📑 [Resume](https://drive.google.com/file/d/1MdikzQamXYA_Um2OO7rUzmNRkr9cZicZ/view) · 이력서 PDF
+
+---
+
+## 📬 Contact
+
+- 📧 [yesol678910@gmail.com](mailto:yesol678910@gmail.com)
