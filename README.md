@@ -64,7 +64,7 @@ Spring Boot, React, Vue.js를 활용한 풀스택 웹 애플리케이션 개발�
 - 학교 일정 달력 화면 및 거래 상태 표시 연동
 - 직거래 예약 성공 시 목록·상세·거래내역 TanStack Query 캐시 일괄 무효화 검증
 
-[![캠퍼스 리마켓 저장소](https://img.shields.io/badge/%EC%A0%80%EC%9E%A5%EC%86%8C-24292f?style=for-the-badge&logo=github)](https://github.com/ykim453/Campus-Remarket) · [![캠퍼스 리마켓 이용하기](https://img.shields.io/badge/%EC%9D%B4%EC%9A%A9%ED%95%98%EA%B8%B0-0969da?style=for-the-badge)](https://campus-remarket-t6vk.onrender.com)
+[![캠퍼스 리마켓 저장소](https://img.shields.io/badge/GitHub-%EC%A0%80%EC%9E%A5%EC%86%8C-24292f?style=flat&logo=github&logoColor=white)](https://github.com/ykim453/Campus-Remarket) [![캠퍼스 리마켓 이용하기](https://img.shields.io/badge/Live-%EC%84%9C%EB%B9%84%EC%8A%A4%20%EC%97%B4%EA%B8%B0-0969da?style=flat)](https://campus-remarket-t6vk.onrender.com)
 
 ### 📝 정보처리기사 오답노트 · 필기 기출 복습 웹앱
 
@@ -81,7 +81,7 @@ Spring Boot, React, Vue.js를 활용한 풀스택 웹 애플리케이션 개발�
 
 **개발 기간:** 2026.11 ~ 2026.12 (개인 프로젝트)
 
-[![정보처리기사 오답노트 저장소](https://img.shields.io/badge/%EC%A0%80%EC%9E%A5%EC%86%8C-24292f?style=for-the-badge&logo=github)](https://github.com/ykim453/jeongcheogi-note-mysql) · [![정보처리기사 오답노트 이용하기](https://img.shields.io/badge/%EC%9D%B4%EC%9A%A9%ED%95%98%EA%B8%B0-0969da?style=for-the-badge)](https://jeongcheogi-note-mysql.onrender.com/)
+[![정보처리기사 오답노트 저장소](https://img.shields.io/badge/GitHub-%EC%A0%80%EC%9E%A5%EC%86%8C-24292f?style=flat&logo=github&logoColor=white)](https://github.com/ykim453/jeongcheogi-note-mysql) [![정보처리기사 오답노트 이용하기](https://img.shields.io/badge/Live-%EC%84%9C%EB%B9%84%EC%8A%A4%20%EC%97%B4%EA%B8%B0-0969da?style=flat)](https://jeongcheogi-note-mysql.onrender.com/)
 
 ### 💎 숨은 보석 · 동네 가게 발견 웹앱
 
@@ -104,7 +104,7 @@ Spring Boot, React, Vue.js를 활용한 풀스택 웹 애플리케이션 개발�
 - 가게 추천 폼에 카카오 우편번호 검색 및 동네 자동 입력 연동
 - 저장한 가게·쿠폰을 모아 보는 내 활동 화면 UI/UX 구성
 
-[![숨은 보석 저장소](https://img.shields.io/badge/%EC%A0%80%EC%9E%A5%EC%86%8C-24292f?style=for-the-badge&logo=github)](https://github.com/ykim453/hidden-gem) · [![숨은 보석 이용하기](https://img.shields.io/badge/%EC%9D%B4%EC%9A%A9%ED%95%98%EA%B8%B0-0969da?style=for-the-badge)](https://yeopgage-swap-demo.buzzytune8193.chatgpt.site/)
+[![숨은 보석 저장소](https://img.shields.io/badge/GitHub-%EC%A0%80%EC%9E%A5%EC%86%8C-24292f?style=flat&logo=github&logoColor=white)](https://github.com/ykim453/hidden-gem) [![숨은 보석 이용하기](https://img.shields.io/badge/Live-%EC%84%9C%EB%B9%84%EC%8A%A4%20%EC%97%B4%EA%B8%B0-0969da?style=flat)](https://yeopgage-swap-demo.buzzytune8193.chatgpt.site/)
 
 ### 🌐 K-링고 (K-Lingo) · 한국어 학습 앱
 
@@ -121,7 +121,7 @@ Spring Boot, React, Vue.js를 활용한 풀스택 웹 애플리케이션 개발�
 
 **개발 기간:** 2026.11 ~ 2026.12 (개인 프로젝트)
 
-[![K-링고 저장소](https://img.shields.io/badge/%EC%A0%80%EC%9E%A5%EC%86%8C-24292f?style=for-the-badge&logo=github)](https://github.com/ykim453/k-lingo) · [![K-링고 이용하기](https://img.shields.io/badge/%EC%9D%B4%EC%9A%A9%ED%95%98%EA%B8%B0-0969da?style=for-the-badge)](https://k-lingo-korean-house.buzzytune8193.chatgpt.site/)
+[![K-링고 저장소](https://img.shields.io/badge/GitHub-%EC%A0%80%EC%9E%A5%EC%86%8C-24292f?style=flat&logo=github&logoColor=white)](https://github.com/ykim453/k-lingo) [![K-링고 이용하기](https://img.shields.io/badge/Live-%EC%84%9C%EB%B9%84%EC%8A%A4%20%EC%97%B4%EA%B8%B0-0969da?style=flat)](https://k-lingo-korean-house.buzzytune8193.chatgpt.site/)
 
 
 ---
