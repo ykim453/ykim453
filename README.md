@@ -40,13 +40,6 @@
       영상과 받아쓰기로 배우는 한국어 웹앱
     </td>
   </tr>
-  <tr>
-    <td colspan="2" align="center" valign="top">
-      <a href="https://github.com/ykim453/wordbaro"><img src="./assets/projects/wordbaro.png" width="50%" alt="워드바로 Windows에서 파일을 끌어 놓고 최근 문서와 즐겨찾기를 여는 첫 화면" /></a><br />
-      <a href="https://github.com/ykim453/wordbaro"><strong>워드바로</strong></a><br />
-      모바일과 Windows에서 쓰는 문서 뷰어
-    </td>
-  </tr>
 </table>
 
 ### 🎓 캠퍼스 리마켓 · 캠퍼스 중고거래·학교생활 플랫폼
@@ -87,14 +80,6 @@
 
 [![K-링고 저장소](https://img.shields.io/badge/%EC%A0%80%EC%9E%A5%EC%86%8C-24292f?style=for-the-badge&logo=github)](https://github.com/ykim453/k-lingo) · [![K-링고 이용하기](https://img.shields.io/badge/%EC%9D%B4%EC%9A%A9%ED%95%98%EA%B8%B0-0969da?style=for-the-badge)](https://k-lingo-korean-house.buzzytune8193.chatgpt.site/)
 
-### 📖 워드바로 · 모바일과 Windows용 문서 뷰어
-
-- PDF 페이지와 한글(HWP/HWPX)·Word·PowerPoint·Excel 문서를 서버 업로드 없이 기기에서 바로 읽을 수 있습니다.
-- 모바일에서는 파일 이름과 내용 해시(SHA-256)를 비교해 중복 사본과 수정본을 구분 관리합니다.
-
-`Flutter` · `Dart` · `Android` · `C#` · `WPF`
-
-[![워드바로 저장소](https://img.shields.io/badge/%EC%A0%80%EC%9E%A5%EC%86%8C-24292f?style=for-the-badge&logo=github)](https://github.com/ykim453/wordbaro)
 
 ---
 
@@ -108,7 +93,6 @@
 | 한글 NFC 받아쓰기 채점 엔진과 `requestId` 멱등성 처리 | [Python · Django (K-링고)](https://github.com/ykim453/k-lingo/blob/main/klingo/grading.py) |
 | 가게 목록과 지도 연결, 지역·업종 필터, 상세 화면 전환 | [React](https://github.com/ykim453/hidden-gem/tree/main/public/features) |
 | 로컬 HTTP 서버에서 API 실행, SQLite 연결과 마이그레이션 적용 | [Node.js · SQLite](https://github.com/ykim453/hidden-gem/blob/main/server.mjs) |
-| 모바일·Windows 오프라인 문서 뷰어 구성 | [Flutter · Dart · WPF](https://github.com/ykim453/wordbaro) |
 
 ---
 
