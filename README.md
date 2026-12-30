@@ -46,8 +46,7 @@
 
 대학생 중고 전공책 거래와 학사 일정·교내 가게 정보를 한곳에서 연결하는 캠퍼스 웹 플랫폼입니다.
 
-**기술 스택:**<br />
-![Java 25](https://img.shields.io/badge/Java%2025-007396?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot 4.0.2](https://img.shields.io/badge/Spring%20Boot%204.0.2-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![MyBatis 4.0.1](https://img.shields.io/badge/MyBatis%204.0.1-2B2B2B?style=flat-square) ![React 19.3.1](https://img.shields.io/badge/React%2019.3.1-61DAFB?style=flat-square&logo=react&logoColor=black) ![TanStack Query 5](https://img.shields.io/badge/TanStack%20Query%205-FF4154?style=flat-square&logo=reactquery&logoColor=white) ![MySQL 8.4 / TiDB](https://img.shields.io/badge/MySQL%208.4%20%2F%20TiDB-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+**기술 스택:** `Java 25` · `Spring Boot 4.0.2` · `MyBatis 4.0.1` · `React 19.3.1` · `TanStack Query 5` · `MySQL 8.4 / TiDB` · `Docker`
 
 **주요 기능:**
 
@@ -70,8 +69,7 @@
 
 정보처리기사 필기 기출 풀이와 날짜별 오답 복습, 아이디 로그인 기반 멀티기기 공부 진도 동기화를 지원하는 웹앱입니다.
 
-**기술 스택:**<br />
-![Python 3.12](https://img.shields.io/badge/Python%203.12-3776AB?style=flat-square&logo=python&logoColor=white) ![Django 5.2](https://img.shields.io/badge/Django%205.2-092E20?style=flat-square&logo=django&logoColor=white) ![React 19](https://img.shields.io/badge/React%2019-61DAFB?style=flat-square&logo=react&logoColor=black) ![MySQL TiDB](https://img.shields.io/badge/MySQL%20TiDB-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Gemini API](https://img.shields.io/badge/Gemini%20API-4285F4?style=flat-square&logo=googlegemini&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black)
+**기술 스택:** `Python 3.12` · `Django 5.2` · `React 19` · `MySQL / TiDB` · `Gemini API` · `Docker` · `Render`
 
 **주요 기능:**
 
@@ -82,20 +80,13 @@
 
 **개발 기간:** 2026.11 ~ 2026.12 (개인 프로젝트)
 
-**내가 맡은 기능:**
-
-- 개인 프로젝트 전 과정 단독 기획·설계·구현 및 운영 배포
-- Django 5.2 인증·CAS 낙관적 잠금 동기화 API 및 TiDB(MySQL) 연동 구현
-- React 19 SPA·브라우저 확장 구현 및 테스트(백엔드 13건·프론트 8건·라이브 E2E 25건) 검증
-
 [![정보처리기사 오답노트 저장소](https://img.shields.io/badge/%EC%A0%80%EC%9E%A5%EC%86%8C-24292f?style=for-the-badge&logo=github)](https://github.com/ykim453/jeongcheogi-note-mysql) · [![정보처리기사 오답노트 이용하기](https://img.shields.io/badge/%EC%9D%B4%EC%9A%A9%ED%95%98%EA%B8%B0-0969da?style=for-the-badge)](https://jeongcheogi-note-mysql.onrender.com/)
 
 ### 💎 숨은 보석 · 동네 가게 발견 웹앱
 
 동네 숨은 가게를 지도에서 발견하고 추천·접근성 제보·제휴 쿠폰까지 연결하는 로컬 큐레이션 웹앱입니다.
 
-**기술 스택:**<br />
-![JavaScript ESM](https://img.shields.io/badge/JavaScript%20ESM-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![React 16.8](https://img.shields.io/badge/React%2016.8-61DAFB?style=flat-square&logo=react&logoColor=black) ![Node.js 22+](https://img.shields.io/badge/Node.js%2022%2B-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![Cloudflare Workers & D1](https://img.shields.io/badge/Cloudflare%20Workers%20%26%20D1-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+**기술 스택:** `JavaScript` · `React 16.8` · `Node.js 22+` · `SQLite` · `Cloudflare Workers & D1`
 
 **주요 기능:**
 
@@ -118,8 +109,7 @@
 
 넷플릭스 스타일 UI로 수준별 코스·영상 클래스·받아쓰기·통화 연습을 오프라인으로 즐기는 한국어 학습 앱입니다.
 
-**기술 스택:**<br />
-![Flutter 3.38](https://img.shields.io/badge/Flutter%203.38-02569B?style=flat-square&logo=flutter&logoColor=white) ![Dart 3.10](https://img.shields.io/badge/Dart%203.10-0175C2?style=flat-square&logo=dart&logoColor=white) ![Android APK](https://img.shields.io/badge/Android%20APK-3DDC84?style=flat-square&logo=android&logoColor=black) ![Flutter Web](https://img.shields.io/badge/Flutter%20Web-4285F4?style=flat-square&logo=googlechrome&logoColor=white)
+**기술 스택:** `Flutter 3.38` · `Dart 3.10` · `Android APK` · `Flutter Web`
 
 **주요 기능:**
 
@@ -129,12 +119,6 @@
 - Levenshtein 문자 단위 받아쓰기 자동 채점 및 오프라인 맞춤법·조사 규칙 교정
 
 **개발 기간:** 2026.11 ~ 2026.12 (개인 프로젝트)
-
-**내가 맡은 기능:**
-
-- 개인 프로젝트 전 과정 단독 기획·UI/UX 설계 및 구현
-- Flutter 3.38 · Dart 3.10 기반 5탭 오프라인 앱 및 오디오·영상 재생 구현
-- 한글 받아쓰기 채점·규칙 교정 엔진 구현, 테스트 10건 통과 및 Android APK·Web 릴리즈 빌드
 
 [![K-링고 저장소](https://img.shields.io/badge/%EC%A0%80%EC%9E%A5%EC%86%8C-24292f?style=for-the-badge&logo=github)](https://github.com/ykim453/k-lingo) · [![K-링고 이용하기](https://img.shields.io/badge/%EC%9D%B4%EC%9A%A9%ED%95%98%EA%B8%B0-0969da?style=for-the-badge)](https://k-lingo-korean-house.buzzytune8193.chatgpt.site/)
 
