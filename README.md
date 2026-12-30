@@ -3,7 +3,6 @@
 </p>
 <p align="center"><strong>사용자 중심의 서비스를 만드는 개발자입니다.</strong><br />
 Spring Boot, React, Vue.js를 활용한 풀스택 웹 애플리케이션 개발을 하고 있습니다.</p>
-<p align="center">프로젝트의 상세 내용은 <a href="https://fossil-whistle-9d8.notion.site/42afde520e7f8078b11df190cc034d98">노션 포트폴리오 ↗</a>에서 확인하실 수 있습니다.</p>
 
 ## 🧰 기술 스택
 
