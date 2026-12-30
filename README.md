@@ -18,24 +18,24 @@
 <table>
   <tr>
     <td width="50%" align="center" valign="top">
-      <a href="https://github.com/ykim453/Campus-Remarket"><img src="./assets/projects/campus-remarket.webp" width="100%" alt="캠퍼스 리마켓의 판매 배너와 가격·거래 장소가 표시된 상품 카드" /></a><br />
+      <a href="https://campus-remarket-t6vk.onrender.com"><img src="./assets/projects/campus-remarket.webp" width="100%" alt="캠퍼스 리마켓의 판매 배너와 가격·거래 장소가 표시된 상품 카드" /></a><br />
       <strong>⭐ 대표 프로젝트</strong> · <a href="https://github.com/ykim453/Campus-Remarket"><strong>캠퍼스 리마켓</strong></a><br />
       캠퍼스 중고거래·학교생활 플랫폼
     </td>
     <td width="50%" align="center" valign="top">
-      <a href="https://github.com/ykim453/jeongcheogi-note-mysql"><img src="./assets/projects/exam-notes.webp" width="100%" alt="정보처리기사 오답노트의 예시 문제 채점 결과와 정답 해설" /></a><br />
+      <a href="https://jeongcheogi-note-mysql.onrender.com/"><img src="./assets/projects/exam-notes.webp" width="100%" alt="정보처리기사 오답노트의 예시 문제 채점 결과와 정답 해설" /></a><br />
       <a href="https://github.com/ykim453/jeongcheogi-note-mysql"><strong>정보처리기사 오답노트</strong></a><br />
       필기 기출 풀이와 오답 복습 웹앱
     </td>
   </tr>
   <tr>
     <td width="50%" align="center" valign="top">
-      <a href="https://github.com/ykim453/hidden-gem"><img src="./assets/projects/hidden-gem.webp" width="100%" alt="숨은 보석의 동네 가게 목록과 달빛 골목책방 상세 정보 및 지도" /></a><br />
+      <a href="https://yeopgage-swap-demo.buzzytune8193.chatgpt.site/"><img src="./assets/projects/hidden-gem.webp" width="100%" alt="숨은 보석의 동네 가게 목록과 달빛 골목책방 상세 정보 및 지도" /></a><br />
       <a href="https://github.com/ykim453/hidden-gem"><strong>숨은 보석</strong></a><br />
       동네 가게 발견과 접근성 제보 웹앱
     </td>
     <td width="50%" align="center" valign="top">
-      <a href="https://github.com/ykim453/k-lingo"><img src="./assets/projects/k-lingo.webp" width="100%" alt="K-링고의 호텔 로비와 층별 학습 메뉴" /></a><br />
+      <a href="https://k-lingo-korean-house.buzzytune8193.chatgpt.site/"><img src="./assets/projects/k-lingo.webp" width="100%" alt="K-링고의 호텔 로비와 층별 학습 메뉴" /></a><br />
       <a href="https://github.com/ykim453/k-lingo"><strong>K-링고</strong></a><br />
       영상과 받아쓰기로 배우는 한국어 학습 앱
     </td>
