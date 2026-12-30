@@ -13,19 +13,6 @@
 
 ---
 
-## 📋 한눈에 보는 프로젝트
-
-| 프로젝트 | 구분 · 핵심 역할 | 스택 | 링크 |
-| --- | --- | --- | --- |
-| **⭐ 캠퍼스 리마켓** | 4인 팀 · React 구매자 화면·예약 상태 동기화·학교 일정·시연 패키징 | Java 25 · Spring Boot 4 · MyBatis · React 19 · MySQL/TiDB | [GitHub](https://github.com/ykim453/Campus-Remarket) · [배포링크](https://campus-remarket-t6vk.onrender.com) · [트러블슈팅](https://github.com/ykim453/Campus-Remarket/blob/main/docs/%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85.md) |
-| **📝 정보처리기사 오답노트** | 개인 · 기출 풀이·오답 메모·Cache Storage 캐시·Django 백엔드 전환 | Python 3.12 · Django 5.1 · SQLite · Gemini API · Docker · Render | [GitHub](https://github.com/ykim453/jeongcheogi-note-mysql) · [배포링크](https://jeongcheogi-study.onrender.com/#library) · [API](https://github.com/ykim453/jeongcheogi-note-mysql/blob/main/docs/API.md) |
-| **💎 숨은 보석** | 4인 팀 · React 가게 발견 피드·지도 연결·카카오 주소 검색 자동 입력 | React · JavaScript · Node.js · Cloudflare Workers · D1 · SQLite | [GitHub](https://github.com/ykim453/hidden-gem) · [배포링크](https://yeopgage-swap-demo.buzzytune8193.chatgpt.site/) · [API](https://github.com/ykim453/hidden-gem/blob/main/docs/API.md) |
-| **🌐 K-링고 (K-Lingo)** | 개인 · 영상 받아쓰기 자동 채점·자유 작문 피드백·Django 백엔드 전환 | Python 3.12 · Django 5.1 · MySQL · JavaScript | [GitHub](https://github.com/ykim453/k-lingo) · [배포링크](https://k-lingo-korean-house.buzzytune8193.chatgpt.site/) · [API](https://github.com/ykim453/k-lingo/blob/main/docs/API.md) |
-| **📖 워드바로** | 개인 · Android·Windows 오프라인 문서 뷰어·중복 사본 관리 (`v1.1.0`) | Flutter · Dart · Android PdfRenderer · C# · WPF | [GitHub](https://github.com/ykim453/wordbaro) · [트러블슈팅](https://github.com/ykim453/wordbaro/blob/main/docs/%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85.md) |
-| **📱 Project Showcase** | 개인 · Android 앱 3종(Shadow Sound · 빛나길 · ScrollStop) 웹 시연·APK | Kotlin · Android · TFLite(YAMNet) · Local VPN · GitHub Pages | [GitHub](https://github.com/ykim453/project-showcase) · [웹 시연](https://ykim453.github.io/project-showcase/) |
-
----
-
 ## 🚀 프로젝트 모음
 
 <table>
