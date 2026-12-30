@@ -7,9 +7,9 @@
 ## 🧰 기술 스택
 
 - **백엔드** · Java, Spring Boot, MyBatis, Python, Django, Node.js, Cloudflare Workers
-- **프런트엔드** · JavaScript, React, TanStack Query, HTML/CSS, 반응형 UI
-- **모바일 · 데스크톱** · Flutter, Dart, Kotlin, Android, C#, WPF
-- **데이터베이스 · 배포** · MySQL, SQLite, Cloudflare D1, Docker, Render
+- **프런트엔드** · JavaScript, React, Vite, TanStack Query, HTML/CSS, 반응형 UI
+- **모바일** · Flutter, Dart, Android
+- **데이터베이스 · 배포 · AI** · MySQL, TiDB, SQLite, Cloudflare D1, Docker, Render, Gemini API
 
 ---
 
