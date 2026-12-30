@@ -57,11 +57,11 @@ Spring Boot, React, Vue.js를 활용한 풀스택 웹 애플리케이션 개발�
 
 **개발 기간:** 2026.11 ~ 2026.12 (팀 프로젝트)
 
-**내가 맡은 기능:**
+**내가 맡은 기능**
 
-- React 기반 구매자 상품 목록·상세·예약 화면 구현
-- 학교 일정 달력 화면 및 거래 상태 표시 연동
-- 직거래 예약 성공 시 목록·상세·거래내역 TanStack Query 캐시 일괄 무효화 검증
+- React 구매자 목록·상세·예약 화면
+- 학교 일정 달력과 거래 상태 표시
+- 예약 후 목록·상세·거래 내역 갱신 검증
 
 [![캠퍼스 리마켓 저장소](https://img.shields.io/badge/GitHub-%EC%A0%80%EC%9E%A5%EC%86%8C-24292f?style=flat&logo=github&logoColor=white)](https://github.com/ykim453/Campus-Remarket) [![캠퍼스 리마켓 이용하기](https://img.shields.io/badge/Live-%EC%84%9C%EB%B9%84%EC%8A%A4%20%EC%97%B4%EA%B8%B0-0969da?style=flat)](https://campus-remarket-t6vk.onrender.com)
 
@@ -97,11 +97,11 @@ Spring Boot, React, Vue.js를 활용한 풀스택 웹 애플리케이션 개발�
 
 **개발 기간:** 2026.11 ~ 2026.12 (팀 프로젝트)
 
-**내가 맡은 기능:**
+**내가 맡은 기능**
 
-- React 기반 가게 발견 피드와 지도 탐색·상세 화면 구현
-- 가게 추천 폼에 카카오 우편번호 검색 및 동네 자동 입력 연동
-- 저장한 가게·쿠폰을 모아 보는 내 활동 화면 UI/UX 구성
+- 가게 발견 피드·지도·상세 화면
+- 카카오 주소 검색과 동네 자동 입력
+- 저장한 가게·쿠폰 모아 보기 화면
 
 [![숨은 보석 저장소](https://img.shields.io/badge/GitHub-%EC%A0%80%EC%9E%A5%EC%86%8C-24292f?style=flat&logo=github&logoColor=white)](https://github.com/ykim453/hidden-gem) [![숨은 보석 이용하기](https://img.shields.io/badge/Live-%EC%84%9C%EB%B9%84%EC%8A%A4%20%EC%97%B4%EA%B8%B0-0969da?style=flat)](https://yeopgage-swap-demo.buzzytune8193.chatgpt.site/)
 
