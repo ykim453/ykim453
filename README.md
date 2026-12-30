@@ -1,7 +1,8 @@
 <p align="center">
   <img src="./assets/profile-gallery-banner.svg" alt="김예솔 · 웹 개발자. 오른쪽 그래프에 화면, API, 데이터베이스가 연결되는 흐름을 담았습니다." width="100%" />
 </p>
-<p align="center"><strong>사용자가 필요한 정보를 쉽게 찾고 다음 행동으로 이어갈 수 있도록 웹 서비스를 만드는 풀스택 개발자 김예솔입니다.</strong></p>
+<p align="center"><strong>사용자 중심의 서비스를 만드는 개발자입니다.</strong><br />
+Spring Boot, React, Vue.js를 활용한 풀스택 웹 애플리케이션 개발을 하고 있습니다.</p>
 <p align="center">프로젝트의 상세 내용은 <a href="https://fossil-whistle-9d8.notion.site/42afde520e7f8078b11df190cc034d98">노션 포트폴리오 ↗</a>에서 확인하실 수 있습니다.</p>
 
 ## 🧰 기술 스택
@@ -18,24 +19,24 @@
 <table>
   <tr>
     <td width="50%" align="center" valign="top">
-      <a href="https://github.com/ykim453/Campus-Remarket"><img src="./assets/projects/campus-remarket.webp" width="100%" alt="캠퍼스 리마켓의 판매 배너와 가격·거래 장소가 표시된 상품 카드" /></a><br />
+      <a href="https://campus-remarket-t6vk.onrender.com"><img src="./assets/projects/campus-remarket.webp" width="100%" alt="캠퍼스 리마켓의 판매 배너와 가격·거래 장소가 표시된 상품 카드" /></a><br />
       <strong>⭐ 대표 프로젝트</strong> · <a href="https://github.com/ykim453/Campus-Remarket"><strong>캠퍼스 리마켓</strong></a><br />
       캠퍼스 중고거래·학교생활 플랫폼
     </td>
     <td width="50%" align="center" valign="top">
-      <a href="https://github.com/ykim453/jeongcheogi-note-mysql"><img src="./assets/projects/exam-notes.webp" width="100%" alt="정보처리기사 오답노트의 예시 문제 채점 결과와 정답 해설" /></a><br />
+      <a href="https://jeongcheogi-note-mysql.onrender.com/"><img src="./assets/projects/exam-notes.webp" width="100%" alt="정보처리기사 오답노트의 예시 문제 채점 결과와 정답 해설" /></a><br />
       <a href="https://github.com/ykim453/jeongcheogi-note-mysql"><strong>정보처리기사 오답노트</strong></a><br />
       필기 기출 풀이와 오답 복습 웹앱
     </td>
   </tr>
   <tr>
     <td width="50%" align="center" valign="top">
-      <a href="https://github.com/ykim453/hidden-gem"><img src="./assets/projects/hidden-gem.webp" width="100%" alt="숨은 보석의 동네 가게 목록과 달빛 골목책방 상세 정보 및 지도" /></a><br />
+      <a href="https://yeopgage-swap-demo.buzzytune8193.chatgpt.site/"><img src="./assets/projects/hidden-gem.webp" width="100%" alt="숨은 보석의 동네 가게 목록과 달빛 골목책방 상세 정보 및 지도" /></a><br />
       <a href="https://github.com/ykim453/hidden-gem"><strong>숨은 보석</strong></a><br />
       동네 가게 발견과 접근성 제보 웹앱
     </td>
     <td width="50%" align="center" valign="top">
-      <a href="https://github.com/ykim453/k-lingo"><img src="./assets/projects/k-lingo.webp" width="100%" alt="K-링고의 호텔 로비와 층별 학습 메뉴" /></a><br />
+      <a href="https://k-lingo-korean-house.buzzytune8193.chatgpt.site/"><img src="./assets/projects/k-lingo.webp" width="100%" alt="K-링고의 호텔 로비와 층별 학습 메뉴" /></a><br />
       <a href="https://github.com/ykim453/k-lingo"><strong>K-링고</strong></a><br />
       영상과 받아쓰기로 배우는 한국어 학습 앱
     </td>
