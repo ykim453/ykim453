@@ -44,8 +44,9 @@
 
 ### 🎓 캠퍼스 리마켓 · 캠퍼스 중고거래·학교생활 플랫폼
 
-- 학생, 사장·매니저, 관리자 4역할 화면과 대학 이메일 인증·학교 범위(`CampusScope`) 격리를 적용했습니다.
-- Spring Boot 4 + MyBatis + MySQL/TiDB 백엔드와 React 19 SPA를 단일 앱으로 통합해 Render + TiDB에 상시 배포했습니다.
+- **한줄소개** · 대학생 중고 전공책 거래와 학사 일정·교내 가게 정보를 한곳에서 연결하는 캠퍼스 웹 플랫폼입니다.
+- **주요기능** · 학생·사장·매니저·관리자 4역할 화면, 대학 이메일 인증 및 학교 범위(`CampusScope`) 격리, 직거래 예약·거래 내역 관리, Spring Boot 4 + MyBatis + MySQL/TiDB와 React 19 SPA 통합 배포
+- **개발기간** · `2026.11 ~ 2026.12` (팀 프로젝트)
 - **내가 맡은 기능** · React 구매자 화면과 학교 일정 달력을 구현하고, 직거래 예약 성공 시 목록·상세·거래내역 TanStack Query 캐시를 일괄 무효화해 상태 동기화를 검증했습니다.
 
 `Java 25` · `Spring Boot 4` · `MyBatis` · `React 19` · `TanStack Query 5` · `MySQL / TiDB` · `Docker`
@@ -54,17 +55,20 @@
 
 ### 📝 정보처리기사 오답노트 · 필기 기출 복습 웹앱
 
-- 21개 회차(2,100문항) 자체 모의고사와 기출 오답 메모·날짜별 복습 달력을 로그인 없이 바로 이용할 수 있습니다.
-- 회차·버전별 Cache Storage 캐싱으로 재방문 시 문항 재요청을 1회 → 0회로 줄였으며, 백엔드를 **Python 3.12 · Django 5.1**로 전환하고 `manage.py test` 11건으로 검증했습니다.
+- **한줄소개** · 정보처리기사 필기 기출 풀이와 날짜별 오답 복습, 아이디 로그인 기반 멀티기기 공부 진도 동기화를 지원하는 웹앱입니다.
+- **주요기능** · 21개 회차 기출 카탈로그와 날짜별 복습 달력, 아이디 로그인·버전(`revision`) 기반 충돌 감지(409)·3-way 병합 동기화, 사진·PDF AI 문항 추출(Gemini API) 및 일일 호출 제한(429), Render + TiDB Cloud(MySQL) 상시 배포
+- **개발기간** · `2026.11 ~ 2026.12` (개인 프로젝트)
+- **내가 맡은 기능** · 개인 프로젝트로 기획부터 Python 3.12 · Django 5.2 백엔드, React 19 SPA, MySQL(TiDB) 연동, 브라우저 확장(`#capture=`) 및 Docker·Render 배포·테스트(백엔드 13건·프론트 8건·라이브 E2E 25건) 전 과정을 직접 구현했습니다.
 
-`Python 3.12` · `Django 5.1` · `SQLite` · `Gemini API` · `Docker` · `Render`
+`Python 3.12` · `Django 5.2` · `React 19` · `MySQL / TiDB` · `Gemini API` · `Docker` · `Render`
 
-[![정보처리기사 오답노트 저장소](https://img.shields.io/badge/%EC%A0%80%EC%9E%A5%EC%86%8C-24292f?style=for-the-badge&logo=github)](https://github.com/ykim453/jeongcheogi-note-mysql) · [![정보처리기사 오답노트 이용하기](https://img.shields.io/badge/%EC%9D%B4%EC%9A%A9%ED%95%98%EA%B8%B0-0969da?style=for-the-badge)](https://jeongcheogi-study.onrender.com/#library)
+[![정보처리기사 오답노트 저장소](https://img.shields.io/badge/%EC%A0%80%EC%9E%A5%EC%86%8C-24292f?style=for-the-badge&logo=github)](https://github.com/ykim453/jeongcheogi-note-mysql) · [![정보처리기사 오답노트 이용하기](https://img.shields.io/badge/%EC%9D%B4%EC%9A%A9%ED%95%98%EA%B8%B0-0969da?style=for-the-badge)](https://jeongcheogi-note-mysql.onrender.com/)
 
 ### 💎 숨은 보석 · 동네 가게 발견 웹앱
 
-- React로 가게 발견 피드, 지도·상세 화면, 쿠폰과 저장한 가게를 모아 보는 내 활동 화면을 구성했습니다.
-- 추천·접근성 제보·점주 승인·제휴 쿠폰을 API로 연결했습니다. 로컬에서는 SQLite, 배포 환경에서는 Cloudflare D1에 데이터를 저장합니다.
+- **한줄소개** · 동네 숨은 가게를 지도에서 발견하고 추천·접근성 제보·제휴 쿠폰까지 연결하는 로컬 큐레이션 웹앱입니다.
+- **주요기능** · 가게 발견 피드·지도·상세·내 활동 화면, 추천·접근성 제보·점주 승인·제휴 쿠폰 API, 로컬 SQLite 및 Cloudflare Workers & D1 배포
+- **개발기간** · `2026.11 ~ 2026.12` (팀 프로젝트)
 - **내가 맡은 기능** · React로 가게 발견 피드와 지도 탐색 화면을 만들고, 가게 추천 폼에 카카오 주소 검색 및 동네 자동 입력을 연결했습니다.
 
 `JavaScript` · `React` · `Node.js` · `SQLite` · `Cloudflare Workers & D1`
@@ -73,10 +77,12 @@
 
 ### 🌐 K-링고 (K-Lingo) · 한국어 학습 웹앱
 
-- 영상과 자막을 연결해 원하는 구간을 반복 재생하고, 한글 NFC 정규화 기반 받아쓰기 자동 채점과 교정 위치를 제공합니다.
-- 비회원 학습 기록은 브라우저에, 회원 학습 기록은 `requestId` 멱등성 제어와 함께 MySQL에 저장하며, 백엔드를 **Python 3.12 · Django 5.1**로 전환해 14개 테스트로 검증했습니다.
+- **한줄소개** · 영상 구간 반복과 듣기·받아쓰기·작문·통화 연습으로 한국어를 익히는 학습 웹앱입니다.
+- **주요기능** · 수준별 12개 코스·오늘의 단어 210개·영상 클래스 구간 반복, 한글 NFC 정규화 기반 받아쓰기 자동 채점 및 교정, 비회원 브라우저 저장과 회원 `requestId` 멱등성 제어 MySQL 동기화
+- **개발기간** · `2026.11 ~ 2026.12` (개인 프로젝트)
+- **내가 맡은 기능** · 개인 프로젝트로 학습 흐름 설계, Python 3.12 · Django 5.2 백엔드·채점 엔진, JavaScript SPA 화면, MySQL 계정 동기화 및 테스트 전 과정을 직접 구현했습니다.
 
-`Python 3.12` · `Django 5.1` · `MySQL` · `JavaScript` · `Docker`
+`Python 3.12` · `Django 5.2` · `MySQL` · `JavaScript` · `Docker`
 
 [![K-링고 저장소](https://img.shields.io/badge/%EC%A0%80%EC%9E%A5%EC%86%8C-24292f?style=for-the-badge&logo=github)](https://github.com/ykim453/k-lingo) · [![K-링고 이용하기](https://img.shields.io/badge/%EC%9D%B4%EC%9A%A9%ED%95%98%EA%B8%B0-0969da?style=for-the-badge)](https://k-lingo-korean-house.buzzytune8193.chatgpt.site/)
 
@@ -89,7 +95,7 @@
 | --- | --- |
 | 회원·거래·학교생활 API와 사용자 역할별 기능 구성 | [Java · Spring Boot](https://github.com/ykim453/Campus-Remarket/tree/main/src/main/java) |
 | SQL 매퍼로 회원·상품·거래 데이터 조회와 변경 | [MyBatis · MySQL](https://github.com/ykim453/Campus-Remarket/tree/main/src/main/resources/mappers) |
-| 기출 카탈로그 API·정적 사이트 내보내기·Gemini AI 추출 | [Python · Django (오답노트)](https://github.com/ykim453/jeongcheogi-note-mysql/blob/main/note/views.py) |
+| 아이디 인증·버전(CAS) 오답노트 동기화·Gemini AI 문항 추출 API | [Python · Django (오답노트)](https://github.com/ykim453/jeongcheogi-note-mysql/tree/main/api) |
 | 한글 NFC 받아쓰기 채점 엔진과 `requestId` 멱등성 처리 | [Python · Django (K-링고)](https://github.com/ykim453/k-lingo/blob/main/klingo/grading.py) |
 | 가게 목록과 지도 연결, 지역·업종 필터, 상세 화면 전환 | [React](https://github.com/ykim453/hidden-gem/tree/main/public/features) |
 | 로컬 HTTP 서버에서 API 실행, SQLite 연결과 마이그레이션 적용 | [Node.js · SQLite](https://github.com/ykim453/hidden-gem/blob/main/server.mjs) |
