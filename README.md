@@ -131,8 +131,8 @@ Spring Boot, React, Vue.js를 활용한 풀스택 웹 애플리케이션 개발�
 | --- | --- |
 | 회원·거래·학교생활 API와 사용자 역할별 기능 구성 | [Java · Spring Boot](https://github.com/ykim453/Campus-Remarket/tree/main/src/main/java) |
 | SQL 매퍼로 회원·상품·거래 데이터 조회와 변경 | [MyBatis · MySQL](https://github.com/ykim453/Campus-Remarket/tree/main/src/main/resources/mappers) |
-| 아이디 인증·버전(CAS) 오답노트 동기화·Gemini AI 문항 추출 API | [Python · Django (오답노트)](https://github.com/ykim453/jeongcheogi-note-mysql/tree/main/api) |
-| 넷플릭스 스타일 5탭 학습 UI, Levenshtein 받아쓰기 채점 및 오프라인 교정 | [Flutter · Dart (K-링고)](https://github.com/ykim453/k-lingo/tree/main/lib) |
+| 아이디 인증·버전(CAS) 오답노트 동기화·Gemini AI 문항 추출 API | [Python · Django](https://github.com/ykim453/jeongcheogi-note-mysql/tree/main/api) |
+| 넷플릭스 스타일 5탭 학습 UI, Levenshtein 받아쓰기 채점 및 오프라인 교정 | [Flutter · Dart](https://github.com/ykim453/k-lingo/tree/main/lib) |
 | 가게 목록과 지도 연결, 지역·업종 필터, 상세 화면 전환 | [React](https://github.com/ykim453/hidden-gem/tree/main/public/features) |
 | 로컬 HTTP 서버에서 API 실행, SQLite 연결과 마이그레이션 적용 | [Node.js · SQLite](https://github.com/ykim453/hidden-gem/blob/main/server.mjs) |
 
