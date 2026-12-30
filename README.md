@@ -37,7 +37,7 @@
     <td width="50%" align="center" valign="top">
       <a href="https://github.com/ykim453/k-lingo"><img src="./assets/projects/k-lingo.webp" width="100%" alt="K-링고의 호텔 로비와 층별 학습 메뉴" /></a><br />
       <a href="https://github.com/ykim453/k-lingo"><strong>K-링고</strong></a><br />
-      영상과 받아쓰기로 배우는 한국어 웹앱
+      영상과 받아쓰기로 배우는 한국어 학습 앱
     </td>
   </tr>
 </table>
@@ -75,14 +75,14 @@
 
 [![숨은 보석 저장소](https://img.shields.io/badge/%EC%A0%80%EC%9E%A5%EC%86%8C-24292f?style=for-the-badge&logo=github)](https://github.com/ykim453/hidden-gem) · [![숨은 보석 이용하기](https://img.shields.io/badge/%EC%9D%B4%EC%9A%A9%ED%95%98%EA%B8%B0-0969da?style=for-the-badge)](https://yeopgage-swap-demo.buzzytune8193.chatgpt.site/)
 
-### 🌐 K-링고 (K-Lingo) · 한국어 학습 웹앱
+### 🌐 K-링고 (K-Lingo) · 한국어 학습 앱
 
-- **한줄소개** · 영상 구간 반복과 듣기·받아쓰기·작문·통화 연습으로 한국어를 익히는 학습 웹앱입니다.
-- **주요기능** · 수준별 12개 코스·오늘의 단어 210개·영상 클래스 구간 반복, 한글 NFC 정규화 기반 받아쓰기 자동 채점 및 교정, 비회원 브라우저 저장과 회원 `requestId` 멱등성 제어 MySQL 동기화
+- **한줄소개** · 넷플릭스 스타일 UI로 수준별 코스·영상 클래스·받아쓰기·통화 연습을 오프라인으로 즐기는 한국어 학습 앱입니다.
+- **주요기능** · 수준별 12개 코스·오늘의 단어 210개·영상 클래스 3개·통화 연습 3시나리오(WAV 132개·MP4 3개·SVG 15개 내장), Levenshtein 문자 단위 받아쓰기 자동 채점 및 오프라인 문장 교정, Android APK 및 웹 동시 빌드 지원
 - **개발기간** · `2026.11 ~ 2026.12` (개인 프로젝트)
-- **내가 맡은 기능** · 개인 프로젝트로 학습 흐름 설계, Python 3.12 · Django 5.2 백엔드·채점 엔진, JavaScript SPA 화면, MySQL 계정 동기화 및 테스트 전 과정을 직접 구현했습니다.
+- **내가 맡은 기능** · 개인 프로젝트로 넷플릭스 스타일 5탭 UI/UX 설계, Flutter 3.38 · Dart 3.10 오프라인 앱 구현, 한글 받아쓰기 채점·규칙 교정 엔진, 로컬 학습 기록 영속화 및 테스트(10건)·APK/Web 릴리즈 빌드 전 과정을 직접 구현했습니다.
 
-`Python 3.12` · `Django 5.2` · `MySQL` · `JavaScript` · `Docker`
+`Flutter` · `Dart` · `Android` · `Web`
 
 [![K-링고 저장소](https://img.shields.io/badge/%EC%A0%80%EC%9E%A5%EC%86%8C-24292f?style=for-the-badge&logo=github)](https://github.com/ykim453/k-lingo) · [![K-링고 이용하기](https://img.shields.io/badge/%EC%9D%B4%EC%9A%A9%ED%95%98%EA%B8%B0-0969da?style=for-the-badge)](https://k-lingo-korean-house.buzzytune8193.chatgpt.site/)
 
@@ -96,7 +96,7 @@
 | 회원·거래·학교생활 API와 사용자 역할별 기능 구성 | [Java · Spring Boot](https://github.com/ykim453/Campus-Remarket/tree/main/src/main/java) |
 | SQL 매퍼로 회원·상품·거래 데이터 조회와 변경 | [MyBatis · MySQL](https://github.com/ykim453/Campus-Remarket/tree/main/src/main/resources/mappers) |
 | 아이디 인증·버전(CAS) 오답노트 동기화·Gemini AI 문항 추출 API | [Python · Django (오답노트)](https://github.com/ykim453/jeongcheogi-note-mysql/tree/main/api) |
-| 한글 NFC 받아쓰기 채점 엔진과 `requestId` 멱등성 처리 | [Python · Django (K-링고)](https://github.com/ykim453/k-lingo/blob/main/klingo/grading.py) |
+| 넷플릭스 스타일 5탭 학습 UI, Levenshtein 받아쓰기 채점 및 오프라인 교정 | [Flutter · Dart (K-링고)](https://github.com/ykim453/k-lingo/tree/main/lib) |
 | 가게 목록과 지도 연결, 지역·업종 필터, 상세 화면 전환 | [React](https://github.com/ykim453/hidden-gem/tree/main/public/features) |
 | 로컬 HTTP 서버에서 API 실행, SQLite 연결과 마이그레이션 적용 | [Node.js · SQLite](https://github.com/ykim453/hidden-gem/blob/main/server.mjs) |
 
